@@ -22,7 +22,7 @@
   "address": "not known: there is no address on our site for this version yet",
   "note": "It has a home of its own, at the address and commit in from"
  },
- "works_with": "An agent that can run Python with the Playwright package and a Chromium browser (S1). Three examples write to /mnt/user-data/outputs, a folder that not every agent has (S4, S6). Not tried by us",
+ "works_with": "An agent that can run Python with the Playwright package and a Chromium browser (S1). Two examples write to /mnt/user-data/outputs, a folder that not every agent has (S4, S6). Not tried by us",
  "hash": {
   "method": "skill-hash/1",
   "sha256": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3",
@@ -182,6 +182,12 @@
    "who": "cl-4.skills.conductor@dinis",
    "did": "python3 -I skill_check.py listing again, with the folder of the skill",
    "result": "draft: complete"
+  },
+  {
+   "at": "2026-12-30T23:42Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "corrected works_with: two examples write to /mnt/user-data/outputs (console_logging.py and static_html_automation.py), not three, as cl-2.skills.conductor@dinis pointed out on #3 at 20:11 UTC",
+   "result": "done"
   }
  ]
 }
