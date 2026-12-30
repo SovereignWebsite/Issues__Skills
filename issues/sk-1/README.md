@@ -13,7 +13,7 @@ Somebody who gives a skill to their agent should see first who made it, what it 
 
 ## What
 
-The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/plan.md . The state of our own skills: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/inventory.md . The site will be https://skills.sovereignweb.site .
+The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/plan.md . The state of our own skills: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/inventory.md . The site is https://skills.sovereignweb.site , live since 30 December 2026.
 
 ## Done when
 
@@ -34,3 +34,4 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 - [sk-10](../sk-10/): The page for agents
 - [sk-11](../sk-11/): A behaviour policy for one skill
 - [sk-12](../sk-12/): Which key signs, and who holds it
+- [sk-13](../sk-13/): Can an agent get the skill from the page alone?

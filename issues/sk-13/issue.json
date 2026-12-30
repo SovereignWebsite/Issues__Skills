@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 13,
+ "label": "sk-13",
+ "title": "Can an agent get the skill from the page alone?",
+ "description": "An agent that has only the address of the page gets sgit 0.2.1, checks its hash, and says where it had to guess.",
+ "status": "open",
+ "created_at": 1798657359000,
+ "updated_at": 1798657359000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:test",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 13,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/13",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T19:02Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/13/comments"
+  }
+ }
+}

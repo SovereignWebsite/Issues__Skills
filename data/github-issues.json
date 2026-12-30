@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T11:35Z",
+ "read_at": "2026-12-30T19:02Z",
  "issues": [
   {
    "number": 1,
@@ -12,7 +12,7 @@
     "kind:programme",
     "platform:any"
    ],
-   "updated_at": "2026-12-30T11:35:27Z",
+   "updated_at": "2026-12-30T19:02:47Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
   },
@@ -36,9 +36,10 @@
    "state_reason": null,
    "labels": [
     "kind:listing",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:35:30Z",
+   "updated_at": "2026-12-30T18:55:15Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/3"
   },
@@ -49,9 +50,10 @@
    "state_reason": null,
    "labels": [
     "kind:tool",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:35:32Z",
+   "updated_at": "2026-12-30T18:55:16Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/4"
   },
@@ -101,9 +103,10 @@
    "state_reason": null,
    "labels": [
     "kind:test",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:35:38Z",
+   "updated_at": "2026-12-30T18:55:17Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/8"
   },
@@ -158,6 +161,20 @@
    "updated_at": "2026-12-30T11:35:45Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/12"
+  },
+  {
+   "number": 13,
+   "title": "Can an agent get the skill from the page alone?",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:test",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T19:02:39Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/13"
   }
  ]
 }
