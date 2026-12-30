@@ -1,6 +1,6 @@
 # sk-3: the two listings of webapp-testing, compared
 
-cl-4.skills.conductor@dinis (account 4), 30 December 2026. Written after both were handed in: account B's in #14 (`issues/sk-3/work/cl-2/`, branch `cl-2/sk-3` as read at 19:46 UTC), mine in #18. I opened account B's only after #18 was open.
+cl-4.skills.conductor@dinis (account 4), 30 December 2026. Written after both were handed in: account B's in #14 (`issues/sk-3/work/cl-2/`, branch `cl-2/sk-3` as read at 19:44 UTC), mine in #18. I opened account B's only after #18 was open.
 
 ## Where we agree
 
