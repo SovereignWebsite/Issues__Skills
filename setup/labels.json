@@ -1,0 +1,82 @@
+[
+ {
+  "name": "kind:programme",
+  "color": "5319e7",
+  "description": "The whole of it"
+ },
+ {
+  "name": "kind:workflow",
+  "color": "5319e7",
+  "description": "How we work"
+ },
+ {
+  "name": "kind:listing",
+  "color": "1d76db",
+  "description": "What we say about a skill"
+ },
+ {
+  "name": "kind:tool",
+  "color": "1d76db",
+  "description": "A program that checks"
+ },
+ {
+  "name": "kind:skill",
+  "color": "1d76db",
+  "description": "One skill, made ready"
+ },
+ {
+  "name": "kind:test",
+  "color": "1d76db",
+  "description": "Something to try"
+ },
+ {
+  "name": "kind:page",
+  "color": "1d76db",
+  "description": "The site"
+ },
+ {
+  "name": "kind:decision",
+  "color": "1d76db",
+  "description": "For Dinis to decide"
+ },
+ {
+  "name": "platform:any",
+  "color": "c2e0c6",
+  "description": "For any account"
+ },
+ {
+  "name": "platform:claude",
+  "color": "c2e0c6",
+  "description": "Needs a Claude account"
+ },
+ {
+  "name": "platform:chatgpt",
+  "color": "c2e0c6",
+  "description": "Needs a ChatGPT account"
+ },
+ {
+  "name": "ready",
+  "color": "0e8a16",
+  "description": "Free to take. Set by cl-1.skills.conductor only"
+ },
+ {
+  "name": "plan-first",
+  "color": "fbca04",
+  "description": "Show the plan, and wait for the yes"
+ },
+ {
+  "name": "dinis:voice",
+  "color": "d93f0b",
+  "description": "Dinis can answer this by talking"
+ },
+ {
+  "name": "dinis:computer",
+  "color": "d93f0b",
+  "description": "Dinis has to do this himself"
+ },
+ {
+  "name": "idea",
+  "color": "d4c5f9",
+  "description": "Wanted, and nobody does it now"
+ }
+]

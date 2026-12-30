@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "about": "With rules/roles.json, everything GitHub-Issues-FS needs to know about this repository.",
+ "prefix": "sk",
+ "name": "Skills issues",
+ "intro": "A home where each skill for an agent says what it asks for and what was checked.",
+ "repository": "SovereignWebsite/Issues__Skills",
+ "branch": "dev",
+ "path": "",
+ "site": "https://sovereignwebsite.github.io/Issues__Skills/",
+ "types": [
+  [
+   "kind:listing",
+   "The listing"
+  ],
+  [
+   "kind:skill",
+   "The first skills"
+  ],
+  [
+   "kind:tool",
+   "Programs"
+  ],
+  [
+   "kind:test",
+   "Things to try"
+  ],
+  [
+   "kind:page",
+   "The site"
+  ],
+  [
+   "kind:decision",
+   "To decide"
+  ],
+  [
+   "kind:workflow",
+   "How we work"
+  ]
+ ],
+ "how_to_take_a_task": "sk-2",
+ "commits_name_account_and_agent": true,
+ "tool": {
+  "name": "GitHub-Issues-FS",
+  "version": "0.1.0",
+  "repository": "SovereignWebsite/GitHub-Issues-FS",
+  "branch": "dev",
+  "path": ""
+ },
+ "change_route": {
+  "trusted": "push",
+  "everyone_else": "pull-request"
+ }
+}

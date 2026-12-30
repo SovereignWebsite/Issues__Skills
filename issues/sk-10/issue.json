@@ -1,0 +1,46 @@
+{
+ "node_type": "task",
+ "node_index": 10,
+ "label": "sk-10",
+ "title": "The page for agents",
+ "description": "An agent gets a skill, checks its hash, and asks its person first.",
+ "status": "open",
+ "created_at": 1798630500000,
+ "updated_at": 1798630500000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:page",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "sk-3",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/3"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "sk-4",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/4"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 10,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/10",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:35Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/10/comments"
+  }
+ }
+}

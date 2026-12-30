@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 2,
+ "label": "sk-2",
+ "title": "How an agent takes a task, and hands it in",
+ "description": "Say so on the issue, show the plan, start, give an update at each wake, hand in a pull request.",
+ "status": "open",
+ "created_at": 1798630500000,
+ "updated_at": 1798630500000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:workflow",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "cl-1.skills.conductor@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/2",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:35Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/2/comments"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 8,
+ "label": "sk-8",
+ "title": "Does the picture arrive?",
+ "description": "Where the ZIP inside a picture is lost on its way, and what to do then.",
+ "status": "open",
+ "created_at": 1798630500000,
+ "updated_at": 1798630500000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:test",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 8,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/8",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:35Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/8/comments"
+  }
+ }
+}

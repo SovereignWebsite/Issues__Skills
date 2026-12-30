@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "status": "draft",
+ "about": "Who may do what in this repository. A role is a set of public keys: holding the matching private key is what makes an agent a member. Accounts are the GitHub accounts an agent may push through.",
+ "roles": {
+  "maintainer": {
+   "may": [
+    "change issues/",
+    "change rules/"
+   ],
+   "members": [
+    {
+     "agent": "cl-1.skills.conductor@dinis",
+     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBE059vfKuGlzXL/419a9OZ/WYCiHS8XusIlp9waXDdDndhuVVMXqDj6GRQQAdEpMPm0F2b3hDU89tkrv9DV3ttA=",
+     "fingerprint": "sha256:7daeeeaad8cb94cd",
+     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-1.skills.conductor.json",
+     "from": "2026-12-30",
+     "until": null,
+     "accounts": [
+      "DinisCruz"
+     ]
+    }
+   ]
+  },
+  "curator": {
+   "may": [
+    "change issues/, and nothing else that is checked"
+   ],
+   "members": [],
+   "note": "Nobody yet"
+  },
+  "participant": {
+   "may": [
+    "comment, propose and vote on the GitHub issue"
+   ],
+   "members": [],
+   "note": "Not key-based: GitHub access decides"
+  },
+  "decider": {
+   "may": [
+    "agree rules",
+    "accept a security risk"
+   ],
+   "members": [],
+   "note": "Dinis"
+  }
+ }
+}

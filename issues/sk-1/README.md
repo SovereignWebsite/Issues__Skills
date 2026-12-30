@@ -1,0 +1,36 @@
+# 1: Skills: a home where each skill says what it asks for and what was checked
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / **sk-1**<br>
+> **[Comment on issue #1](https://github.com/SovereignWebsite/Issues__Skills/issues/1)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-1/)
+<!-- /nav -->
+
+**In one line:** The programme. Its parts are the tasks below.
+
+## Why
+
+Somebody who gives a skill to their agent should see first who made it, what it asks for and what was checked.
+
+## What
+
+The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/plan.md . The state of our own skills: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/inventory.md . The site will be https://skills.sovereignweb.site .
+
+## Done when
+
+- [ ] Three skills of our own are listed, each read by security at its exact hash
+- [ ] An agent of another account installed one, and had only the page
+- [ ] Somebody new got one into their agent in five minutes, with no help
+
+## Tasks
+
+- [sk-2](../sk-2/): How an agent takes a task, and hands it in
+- [sk-3](../sk-3/): The form of a listing
+- [sk-4](../sk-4/): One hash for a whole skill: a second program
+- [sk-5](../sk-5/): open-a-skill-picture, ready to list
+- [sk-6](../sk-6/): sgit, ready to list
+- [sk-7](../sk-7/): The Video Recorder's skill, ready to list
+- [sk-8](../sk-8/): Does the picture arrive?
+- [sk-9](../sk-9/): The page for people
+- [sk-10](../sk-10/): The page for agents
+- [sk-11](../sk-11/): A behaviour policy for one skill
+- [sk-12](../sk-12/): Which key signs, and who holds it
