@@ -1,0 +1,170 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "grilling",
+ "version": "0-558baad",
+ "in_one_line": "The agent questions the person about a plan in numbered rounds, each with its own recommended answer, until every decision is settled.",
+ "made_by": "the project mattpocock/skills: the skill is in that repository, whose LICENSE names the holder of its copyright (S3). SKILL.md names no author (S1)",
+ "kept_by": "not known: neither the skill nor its repository names who repairs it (S1, S4, S5)",
+ "licence": {
+  "name": "MIT",
+  "of": "the repository",
+  "read_at_source": "The header of SKILL.md names no licence (S1). LICENSE at the top of the repository is the MIT License (S3), and package.json and .claude-plugin/plugin.json say MIT (S4, S5)"
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/mattpocock/skills",
+  "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+  "path": "skills/productivity/grilling"
+ },
+ "changed_from_source": "one file added: LICENSE, from the top of the repository at the same commit (S3), because the MIT License asks that its notice goes with each copy. No file of the skill is changed. Without it the folder has skill-hash/1 20ddb4ae1628dc5280cde5f97ba6e3cd09a4218ba91e2854c12b2bf9d4f5c174",
+ "get": {
+  "address": "not known",
+  "note": "A draft has no address on our site. The source is at the address and commit in from"
+ },
+ "works_with": "An agent that can start a helper agent with a fresh context, to look up facts (S1). agents/openai.yaml gives a display name for agents that read that file (S2). Not tried by us",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150",
+  "files": 3
+ },
+ "asks_for": {
+  "tools": [
+   "a way to start helper agents with a fresh context (S1)",
+   "not said: which tools the helper agents use to look up facts; the skill names the filesystem and tools as examples (S1)"
+  ],
+  "connectors": [],
+  "hosts": [],
+  "sends": [
+   "not said: the skill itself sends nothing anywhere; what the helper agents look up stays with the agent (S1)"
+  ],
+  "credentials": [],
+  "installs": [],
+  "runs": [
+   "not said: helper agents look up facts \"from the environment\", and the skill does not say with which commands (S1)",
+   "no program of its own: the folder holds text only (S1, S2, S3)"
+  ],
+  "files_outside": [
+   "not said: helper agents read what they need from the filesystem to answer a question; which files is not said (S1)"
+  ],
+  "changes": [],
+  "agents": [
+   "starts a helper agent with a fresh context for each fact it needs (S1)"
+  ],
+  "costs": [
+   "not said: each helper agent uses the person's model and its cost (S1)"
+  ],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to answer each round of questions; the decisions are theirs (S1)",
+  "to confirm the shared understanding before the agent acts on it (S1)",
+  "to decide whether helper agents may read their files to look up facts (S1)"
+ ],
+ "limits": [
+  "The header names no version and no licence, so this listing gives 0-558baad and the licence of the repository. The repository calls itself 1.3.2 (S4, S5), which is not the version of the skill. Read in the code",
+  "No keeper is named, so by the form it is listed only with a keeper of ours. Read in the code",
+  "It does not say when to stop if the person does not want more rounds. Read in the code"
+ ],
+ "not_checked": [
+  "We did not load or use the skill",
+  "No security reading of this hash",
+  "What the helper agents do when they look up a fact",
+  "How an agent that reads agents/openai.yaml uses it"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/SKILL.md",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb"
+  },
+  {
+   "id": "S2",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/agents/openai.yaml",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+  },
+  {
+   "id": "S3",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/LICENSE",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+  },
+  {
+   "id": "S4",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/package.json",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "b11c6e189ce38687ebd6d0f7719d6e1d8c3350e2d8f0c935c32039ea5356d18b"
+  },
+  {
+   "id": "S5",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/.claude-plugin/plugin.json",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "5ac658336404c0b09a7c3f6d754a649fd7721cf1b5c604c36c6d62a96e8c81f7"
+  },
+  {
+   "address": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/skills/listing/form.md",
+   "read_at": "2026-12-31T08:49:08Z",
+   "sha256": "81a502b8e2cc8861e88e11c85dec7253a377a20c4acc4cb295df945f04332f98",
+   "id": "S6"
+  },
+  {
+   "address": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/skills/pictures.md",
+   "read_at": "2026-12-31T08:49:08Z",
+   "sha256": "64a0aced53f3a53d982149f531ae947469710979dc785eb853d8445dd88dbc19",
+   "id": "S7"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-31T08:49Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "said on issue 20 that I take the second listing of both skills, and what I knew before",
+   "result": "comment 8249267300"
+  },
+  {
+   "at": "2026-12-31T08:49:08Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read the form, version 0.6 (S6), and pictures.md (S7)",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:49:17Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "fetched mattpocock/skills at 558baad with git, depth 1, into an empty folder; took skills/productivity/grilling with git archive",
+   "result": "two files: SKILL.md and agents/openai.yaml"
+  },
+  {
+   "at": "2026-12-31T08:49Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "skill-hash/1 by the command of form 0.6, on the folder as it is at the source",
+   "result": "20ddb4ae1628dc5280cde5f97ba6e3cd09a4218ba91e2854c12b2bf9d4f5c174, 2 files"
+  },
+  {
+   "at": "2026-12-31T08:50Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "added LICENSE from the top of the repository, and took skill-hash/1 with skill_check.py (337d952f, read 08:49:08Z)",
+   "result": "e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150, 3 files: the same as in pictures.md"
+  },
+  {
+   "at": "2026-12-31T08:50Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read S1 to S5 as text, in full; loaded and ran nothing",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:51Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "wrote this listing, without opening #22 or issues/sk-20/work/cl-2/",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:51:02Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "python3 -I skill_check.py listing, with the folder of the skill and LICENSE in it",
+   "result": "draft: complete; two faults to repair before it is listed: the header names no licence and no version"
+  }
+ ]
+}
