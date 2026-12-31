@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "webapp-testing",
+ "version": "0-719bc4d",
+ "in_one_line": "An agent writes and runs Python scripts with Playwright that open a web application on the same computer, look at it, use it and take screenshots.",
+ "made_by": "Anthropic: the licence in the skill says \"Copyright 2026 Anthropic, PBC.\" (S2), and it is in the repository anthropics/skills",
+ "kept_by": "not known. It is in Anthropic's repository, which does not say who repairs it (S7)",
+ "licence": {
+  "name": "Apache-2.0",
+  "of": "the skill",
+  "read_at_source": "The header says \"Complete terms in LICENSE.txt\" (S1). LICENSE.txt in the skill is the text of the Apache License 2.0, with the copyright line filled in (S2)."
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/anthropics/skills",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "path": "skills/webapp-testing"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing",
+  "note": "The source, at a full commit. There is no address on our site: this is a draft."
+ },
+ "works_with": "An agent with a shell, Python 3, Playwright for Python and a Chromium that Playwright can start. Not tried by us. Two of the examples write to /mnt/user-data/outputs, a folder that many computers do not have (S3, S5).",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3",
+  "files": 6
+ },
+ "asks_for": {
+  "tools": [
+   "a shell, and a way to write files (S1)",
+   "Python 3 (S1, S6)",
+   "Playwright for Python, with Chromium (S1, S3, S4, S5). The skill has no line that installs them",
+   "what the application itself needs to start, such as npm in the examples (S1)"
+  ],
+  "connectors": [],
+  "hosts": [
+   "localhost, on the ports that the agent gives: 5173 and 3000 in the examples (S1, S3, S4, S6)",
+   "not said: any address that the tested page itself connects to",
+   "www.apache.org: only named, in the text of the licence (S2)"
+  ],
+  "sends": [
+   "not said: what is typed into the tested application goes where that application sends it. The skill itself sends nothing elsewhere (S1, S3, S4, S5, S6)"
+  ],
+  "credentials": [],
+  "installs": [],
+  "runs": [
+   "Python scripts that the agent writes, with Playwright (S1)",
+   "scripts/with_server.py: each --server text runs in a shell, as it is written; then the command after -- runs, without a shell (S6)",
+   "the programs of the application, such as npm run dev or python server.py (S1)",
+   "Chromium, without a window (S1, S3, S4, S5)",
+   "it does not tell the agent to run code that it downloads"
+  ],
+  "files_outside": [
+   "writes screenshots to /tmp: inspect.png and page_discovery.png (S1, S4)",
+   "writes to /mnt/user-data/outputs: console.log, static_page.png and after_submit.png (S3, S5)",
+   "reads the HTML files of the person that are tested (S1, S5)"
+  ],
+  "changes": [
+   "the screenshots and the log stay, and nothing in the skill deletes them (S1, S3, S4, S5)",
+   "a server can go on running after with_server.py says that it stopped: see limits (S6)",
+   "what a test does in the application stays there: one example fills in a form and sends it (S5)"
+  ],
+  "agents": [],
+  "costs": [],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to say which application may be tested, and with which data: a test clicks and sends forms (S5)",
+  "to decide whether the agent reads the scripts before it runs them. The skill says \"DO NOT read the source until you try running the script first\" (S1)",
+  "to install Playwright and its Chromium, or to allow it"
+ ],
+ "limits": [
+  "It tells the agent to run its scripts before reading them: \"They exist to be called directly as black-box scripts rather than ingested into your context window\" (S1). with_server.py has 106 lines",
+  "with_server.py stops the shell that it started, and not what runs under it. With a line such as cd frontend && npm run dev, the server can go on, and the script still says \"All servers stopped\" (S6). Read in the code; the same way of stopping was tried in lines of our own, and the program below the shell went on",
+  "with_server.py keeps what a server prints, and never reads it. A server that prints a lot can stand still (S6). Read in the code; the same was tried in lines of our own with 300 KB, and it stood still",
+  "with_server.py takes a server as ready when anything answers on that port, also another program that was there before (S6). Read in the code, not tried",
+  "The header names no version (S1)",
+  "The README of the repository says that its skills are \"provided for demonstration and educational purposes only\" (S7)"
+ ],
+ "not_checked": [
+  "We did not load the skill, and ran none of its programs",
+  "Whether the examples work with today's Playwright: the skill names no version of it",
+  "What Playwright and Chromium bring and do: they are not part of this hash",
+  "Whether the file with_server.py may be run as a program: the hash does not show it",
+  "This is not a security reading"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+  },
+  {
+   "id": "S2",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/LICENSE.txt",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+  },
+  {
+   "id": "S3",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/console_logging.py",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da"
+  },
+  {
+   "id": "S4",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/element_discovery.py",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0"
+  },
+  {
+   "id": "S5",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/static_html_automation.py",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064"
+  },
+  {
+   "id": "S6",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/scripts/with_server.py",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd"
+  },
+  {
+   "id": "S7",
+   "address": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/README.md",
+   "read_at": "2026-12-30T19:11:54Z",
+   "sha256": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T19:11:35Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "took the six files from a git clone at the commit above, and read all of them as text",
+   "result": "22394 bytes. Nothing of the skill was loaded, run or followed"
+  },
+  {
+   "at": "2026-12-30T19:11:54Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "calculated skill-hash/1 with the shell command of the form, and read the first 60 lines of S7",
+   "result": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3"
+  },
+  {
+   "at": "2026-12-30T19:11:54Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "skill_check.py check (Site__Agent__Conductor 9f46ab9, sha256 97c6c805a258aa6812397ce09d54f57b5d3def0e8803c62dab61f0f334a0b48b), after reading what changed in the program since f279bce",
+   "result": "the same hash. One fault: no version in the header"
+  },
+  {
+   "at": "2026-12-30T19:12:04Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "tried two ways of Python that S6 uses, in lines of our own: pattern.py, beside this file, sha256 e0ea20018dfb8a2f76931c8375c1349523ddb2c536fee120c5cf0a9b7305f3c9, with Python 3.13.18 on Linux",
+   "result": "a program below a shell went on after the shell was stopped, and a program whose 300 KB of output nobody read stood still"
+  },
+  {
+   "at": "2026-12-30T19:12Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "wrote this listing. There was no other listing of this skill on issue 3, and none was looked for elsewhere",
+   "result": "draft. Known before: a line in the notes of cl-1.skills.conductor, that the checker finds no version in the header"
+  }
+ ]
+}
