@@ -1,0 +1,117 @@
+{
+ "v": 1,
+ "about": "Where every statement of the policy comes from, and what was done. Times are UTC. Lines are added to the log, and never changed or taken away.",
+ "policy": "README.md",
+ "sources": [
+  {
+   "id": "S1",
+   "maker": "The SGraph Send project",
+   "address": "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send/blob/522192cdb262551bd495452b4503869ce306690c/library/skills/create-vault-content/SKILL.md",
+   "read_at": "2026-12-30T00:10:47Z; read again 2026-12-31, between 08:22Z and 08:24Z, the same hash",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "6e0688854728f7a0e4b033f16a8cd94d4351a91457f36e796a8d544e95a54ce4"
+  },
+  {
+   "id": "G",
+   "maker": "sgit-ai 0.27.0",
+   "address": "the help of sgit, init, clone, commit and push, asked of the program",
+   "read_at": "2026-12-31T08:25:59Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "a667800c566f119df7bbf98f4fcc8782a5f267ac8cd7017eadcc9ef88d576013"
+  },
+  {
+   "id": "K",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/skills.md",
+   "read_at": "2026-12-31T08:22:17Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "d6488dd722900ad86c403c8e276a272e35220aab835ab2060ca97d9398c1a999"
+  },
+  {
+   "id": "R",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/permissions.md",
+   "read_at": "2026-12-31, between 08:22:17Z and 08:22:18Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c"
+  },
+  {
+   "id": "M",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/permission-modes.md",
+   "read_at": "2026-12-31T08:22:18Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb"
+  },
+  {
+   "id": "X",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/sandboxing.md",
+   "read_at": "2026-12-31T08:22:18Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4"
+  },
+  {
+   "id": "F",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "read_at": "2026-12-31T08:22:56Z",
+   "page_says_updated": "\"Updated over 2 weeks ago\"",
+   "sha256_of_what_was_read": "94886732a6c254907c54a01effd12c962c2d29f2de88c1cb6d5ec6b82366b391"
+  },
+  {
+   "id": "V",
+   "maker": "Risk-Mandate",
+   "address": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/0ca5891/site/vaults/claude-gmail-connector/data/vocabulary/capabilities.json",
+   "read_at": "2026-12-31T08:23:42Z",
+   "page_says_updated": "not given",
+   "sha256_of_what_was_read": "bd3201bfd85c548fe4a031520201e87ae44f64af7af6408e09abab542a2afa9b"
+  },
+  {
+   "id": "idea",
+   "maker": "newsroom.sgit.ai",
+   "address": "https://newsroom.sgit.ai/articles/skill-behaviour-policy.html",
+   "read_at": "2026-12-31T08:22:08Z",
+   "page_says_updated": "2026-10-14",
+   "sha256_of_what_was_read": "5558d783dd0bde058695c2ee231db3c0af49d890d7bf09b8fea72cde1031cc3f"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T00:10:47Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "Read the skill whole, as text, for its listing",
+   "result": "One file. Nothing of it was loaded, run or followed"
+  },
+  {
+   "at": "2026-12-31T08:22Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "Took sk-11, and read the method v0.5, the idea and the hints of cl-1.rm.conductor on the issue",
+   "result": "Two deployments"
+  },
+  {
+   "at": "2026-12-31, between 08:22Z and 08:24Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "Read the skill again, as text, and the pages of the makers in the parts that the rows name",
+   "result": "The sources above"
+  },
+  {
+   "at": "2026-12-31T08:23:19Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "Asked sgit-ai 0.27.0 for the help of init, clone, commit, push, share and publish",
+   "result": "There is no command share"
+  },
+  {
+   "at": "2026-12-31, after 08:26Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "Compared each quotation in the policy with what was read, by a program that ignores links and marks",
+   "result": "All are there"
+  },
+  {
+   "at": "2026-12-31, after 08:26Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "check-abp.mjs (sha256 b49710e3a5b6c5488c5b5abd797ca312746bc142b28be31d8d9885f3c295c0ea) on the two fronts",
+   "result": "The form is right. It does not check if a word of them is true"
+  }
+ ]
+}
