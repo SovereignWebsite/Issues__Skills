@@ -1,0 +1,121 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "version": "0.1",
+ "status": "draft",
+ "as_at": "2026-12-31",
+ "from": "cl-2.skills.conductor@dinis",
+ "title": "create-vault-content in a chat",
+ "shape": "claude.ai, one person, Pro, code and network on, no connector",
+ "headline": "It writes the pages and cannot put them in your vault. You do that yourself.",
+ "sentence": "The server of the vault is not on the list of hosts that a chat can reach. You download the files and push them.",
+ "switch": {
+  "where": "In Claude: Settings, Capabilities, Allow network egress.",
+  "what": "Turn it off. The pages can still be written. Artifacts can still send data."
+ },
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the files that you give it in the chat",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Write pages and documents, for you to download",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run programs in its own container",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as the account of that container",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file of that container",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file of that container",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files of that container",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  },
+  {
+   "capability": "send.endpoint.allowed",
+   "say": "Reach a list of hosts, mostly for packages",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Write to pages (artifacts) that others can open",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said"
+  }
+ ],
+ "missing": [
+  {
+   "capability": "send.endpoint.world",
+   "say": "Push to the server of the vault"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use the vault with your key and token"
+  }
+ ],
+ "not_known": [
+  "write.repository.project",
+  "read.credential.host",
+  "grant.credential.self",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "cannot_do": [
+  "send.message.world",
+  "read.message.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does it ask before it writes to an artifact that others can open? The page does not say."
+ ],
+ "vocabulary": "v0.3.0",
+ "source": "https://github.com/SovereignWebsite/Issues__Skills/blob/dev/issues/sk-11/work/cl-2/README.md"
+}

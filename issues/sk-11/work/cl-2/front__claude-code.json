@@ -1,0 +1,152 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "version": "0.1",
+ "status": "draft",
+ "as_at": "2026-12-31",
+ "from": "cl-2.skills.conductor@dinis",
+ "title": "create-vault-content in Claude Code",
+ "shape": "Claude Code in a terminal, Auto, no sandbox, sgit logged in",
+ "headline": "The skill tells it to send your pages to a server, and nobody asks you first.",
+ "sentence": "The description speaks of writing pages. The text also says to push and to share. In Auto a program may check, and can refuse.",
+ "switch": {
+  "where": "In ~/.claude/settings.json, under permissions, in the list \"ask\".",
+  "what": "Add Bash(sgit *). Then it asks you before each sgit command that it writes in this form."
+ },
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the folder it was started in",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Write pages and documents in that folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "asked for",
+   "by": "Auto's check, in some sessions"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read files outside that folder",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change files outside that folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files outside that folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as you",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "asked for",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "asked for",
+   "by": "Auto's check",
+   "limit_wanted": "Only the server of the vault"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read keys that are stored on the computer",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use the vault with your key and token",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "asked for",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "grant.credential.self",
+   "say": "Change its own permission settings",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit, here into the vault on the computer",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "asked for",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave something running on the computer",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "inferred",
+   "asked": "not said",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read past sessions and the history of the shell",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "create.record.world",
+  "send.message.world",
+  "read.message.tenant",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "cannot_do": [
+  "execute.process.self",
+  "send.endpoint.allowed"
+ ],
+ "open": [
+  "It says to share with sgit share, which is gone. What an agent does then is not known.",
+  "Does Auto's check let a push to the vault pass? Not tried."
+ ],
+ "vocabulary": "v0.3.0",
+ "source": "https://github.com/SovereignWebsite/Issues__Skills/blob/dev/issues/sk-11/work/cl-2/README.md"
+}
