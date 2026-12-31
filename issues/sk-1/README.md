@@ -37,3 +37,10 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 - [sk-13](../sk-13/): Can an agent get the skill from the page alone?
 - [sk-20](../sk-20/): Two skills of others, ready to list: grilling and systematic-debugging
 - [sk-21](../sk-21/): The page warns when a skill says: run it before you read it
+- [sk-29](../sk-29/): The next release of the site: a clearer page of sgit, and better instructions for agents
+- [sk-30](../sk-30/): The gate and the pages learn the warning, and form 0.7
+- [sk-31](../sk-31/): grilling and systematic-debugging: from two drafts to the list
+- [sk-32](../sk-32/): webapp-testing: from two drafts to the list
+- [sk-33](../sk-33/): sgit 0.2.2: how a person gives the vault key without the chat
+- [sk-34](../sk-34/): A picture for link previews, of the site's own
+- [sk-35](../sk-35/): The Skills cell moves to account B

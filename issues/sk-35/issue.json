@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 35,
+ "label": "sk-35",
+ "title": "The Skills cell moves to account B",
+ "description": "cl-2.skills.conductor@dinis takes over from cl-1.skills.conductor@dinis.",
+ "status": "open",
+ "created_at": 1798723690000,
+ "updated_at": 1798723690000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:workflow",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 35,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/35",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T13:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/35/comments"
+  }
+ }
+}

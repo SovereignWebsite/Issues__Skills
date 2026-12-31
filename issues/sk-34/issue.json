@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 34,
+ "label": "sk-34",
+ "title": "A picture for link previews, of the site's own",
+ "description": "The site still shows the neutral picture that it was made with.",
+ "status": "open",
+ "created_at": 1798723690000,
+ "updated_at": 1798723690000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:page",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 34,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/34",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T13:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/34/comments"
+  }
+ }
+}

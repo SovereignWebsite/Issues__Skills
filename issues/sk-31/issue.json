@@ -1,0 +1,41 @@
+{
+ "node_type": "task",
+ "node_index": 31,
+ "label": "sk-31",
+ "title": "grilling and systematic-debugging: from two drafts to the list",
+ "description": "The listings are there twice. What is missing is a reading, one final listing each, and Dinis's yes.",
+ "status": "open",
+ "created_at": 1798723690000,
+ "updated_at": 1798723690000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:skill",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "sk-30",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/30"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 31,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/31",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T13:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/31/comments"
+  }
+ }
+}

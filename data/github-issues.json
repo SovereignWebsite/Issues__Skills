@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T13:26Z",
+ "read_at": "2026-12-31T13:28Z",
  "issues": [
   {
    "number": 1,
@@ -12,7 +12,7 @@
     "kind:programme",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T07:53:44Z",
+   "updated_at": "2026-12-31T13:28:23Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
   },
@@ -199,6 +199,85 @@
    "updated_at": "2026-12-31T10:26:58Z",
    "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/21"
+  },
+  {
+   "number": 29,
+   "title": "The next release of the site: a clearer page of sgit, and better instructions for agents",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:page",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:10Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/29"
+  },
+  {
+   "number": 30,
+   "title": "The gate and the pages learn the warning, and form 0.7",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:tool",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:12Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/30"
+  },
+  {
+   "number": 31,
+   "title": "grilling and systematic-debugging: from two drafts to the list",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:skill",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:14Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/31"
+  },
+  {
+   "number": 32,
+   "title": "webapp-testing: from two drafts to the list",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:skill",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/32"
+  },
+  {
+   "number": 33,
+   "title": "sgit 0.2.2: how a person gives the vault key without the chat",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:skill",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:17Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/33"
+  },
+  {
+   "number": 34,
+   "title": "A picture for link previews, of the site's own",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:page",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T13:28:19Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/34"
   }
  ]
 }
