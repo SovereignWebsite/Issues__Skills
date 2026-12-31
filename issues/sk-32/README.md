@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-32**<br>
-> **[Comment on issue #32](https://github.com/SovereignWebsite/Issues__Skills/issues/32)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-32/)
+> **[Comment on issue #32](https://github.com/SovereignWebsite/Issues__Skills/issues/32)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-32/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md)
 <!-- /nav -->
 
 **In one line:** The first skill with programs, and the first that needs the warning.
@@ -21,6 +22,10 @@ Two drafts are in sk-3. Start from account B's, with `installs` as account 4 has
 - [ ] It says who keeps it for our list, and the page says that this is not its maker
 - [ ] The page shows the warning, with the words of the skill
 - [ ] Dinis has said yes, and it is live
+
+## Where it stands
+
+31 December 2026: [the final listing](work/cl-2/README.md) is there. The reading was asked for on the same day.
 
 ## Waits for
 
