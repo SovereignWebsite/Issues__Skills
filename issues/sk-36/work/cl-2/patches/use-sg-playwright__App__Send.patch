@@ -1,0 +1,41 @@
+diff --git a/library/skills/use-sg-playwright/SKILL.md b/library/skills/use-sg-playwright/SKILL.md
+index 4884f71..c712b96 100644
+--- a/library/skills/use-sg-playwright/SKILL.md
++++ b/library/skills/use-sg-playwright/SKILL.md
+@@ -1,6 +1,10 @@
+ ---
+ name: use-sg-playwright
+-description: Drive the SG/Playwright browser-automation service over HTTP — navigate pages, run scripted multi-step sequences, take screenshots/PDFs, extract DOM/text/HTML, batch-probe one page from many angles, or hold a stateful browser session. Trigger when the user asks to "navigate to a URL", "take a screenshot of a page", "scrape a page", "fill a form on a site", "extract the DOM from", "render a PDF of", "click a button on", "drive a browser", or any phrasing that means "remote-control a real Chromium instance through the sg-playwright API". The launching operator gives you a HOST (the FQDN of an ephemeral sg-compute EC2 / a /pw vault proxy) and a TOKEN; every call is HTTP — you hold no browser yourself. CRITICAL on auth: use `x-sgraph-access-token: ${TOKEN}` for `${HOST}/pw/...` (the proxied production path) and `X-API-Key: ${TOKEN}` for direct stack access — sending the wrong header gets 401 on every call.
++description: >-
++  Drive the SG/Playwright browser-automation service over HTTP — navigate pages, run scripted multi-step sequences, take screenshots/PDFs, extract DOM/text/HTML, batch-probe one page from many angles, or hold a stateful browser session. Trigger when the user asks to "navigate to a URL", "take a screenshot of a page", "scrape a page", "fill a form on a site", "extract the DOM from", "render a PDF of", "click a button on", "drive a browser", or any phrasing that means "remote-control a real Chromium instance through the sg-playwright API". The launching operator gives you a HOST (the FQDN of an ephemeral sg-compute EC2 / a /pw vault proxy) and a TOKEN; every call is HTTP — you hold no browser yourself. CRITICAL on auth: use `x-sgraph-access-token: ${TOKEN}` for `${HOST}/pw/...` (the proxied production path) and `X-API-Key: ${TOKEN}` for direct stack access — sending the wrong header gets 401 on every call.
++license: Apache-2.0
++metadata:
++  version: "0.1.0"
+ ---
+ 
+ # use-sg-playwright
+@@ -54,7 +58,7 @@ curl -sf -H "X-API-Key: ${TOKEN}"             "${HOST}/health/info"           #
+ | Prometheus metrics | `GET /metrics` |
+ | Capability detection | `GET /health/capabilities` |
+ 
+-## The 24 step verbs
++## The 25 step verbs
+ 
+ Linear pipeline steps for `/sequence/execute`, building blocks for `/inspect` probes:
+ 
+@@ -63,9 +67,14 @@ navigate        click           fill            press           select
+ scroll          wait            wait_for        screenshot      evaluate        dispatch_event
+ set_viewport    get_content     get_url         get_text        get_html        get_dom_tree
+ get_a11y_tree   get_pdf         get_console_tail   get_network_failures
+-video_start     video_stop
++set_cookie      video_start     video_stop
+ ```
+ 
++`set_cookie` sets a cookie on the request's OWN fresh browser context (stateless —
++discarded when the request ends); needs exactly one of `url` / `domain` (+`path`,
++default `/`). A "reload" showing the cookie is simply a second `navigate` in the
++same request.
++
+ ### `wait_for` predicates (precedence, top to bottom)
+ 
+ | Field | What it waits for |
