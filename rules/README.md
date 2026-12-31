@@ -54,7 +54,7 @@ Who may do what in this repository. A role is a set of public keys: holding the 
 
 | Role | May | Members, by key |
 |---|---|---|
-| **maintainer** | change issues/, change rules/ | cl-1.skills.conductor@dinis (`sha256:7daeeeaad8cb94cd`) |
+| **maintainer** | change issues/, change rules/ | cl-1.skills.conductor@dinis (`sha256:7daeeeaad8cb94cd`)<br>cl-2.skills.conductor@dinis (`sha256:35a604706cb5b938`) |
 | **curator** | change issues/, and nothing else that is checked | Nobody yet |
 | **participant** | comment, propose and vote on the GitHub issue | Not key-based: GitHub access decides |
 | **decider** | agree rules, accept a security risk | Dinis |

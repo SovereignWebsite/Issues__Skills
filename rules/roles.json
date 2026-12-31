@@ -19,6 +19,17 @@
      "accounts": [
       "DinisCruz"
      ]
+    },
+    {
+     "agent": "cl-2.skills.conductor@dinis",
+     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEWCx4N2zD1D80gdY83glMa4dmv5ghyJYngaW9dpjXz3HPRS8ooimZsbWAaOXRZaSJ8MjRWXiGPKzqsZj2+D/8c=",
+     "fingerprint": "sha256:35a604706cb5b938",
+     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-2.skills.conductor.json",
+     "from": "2026-12-31",
+     "until": null,
+     "accounts": [
+      "riskmandate-agent"
+     ]
     }
    ]
   },
