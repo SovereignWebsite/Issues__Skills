@@ -1,6 +1,6 @@
 # sk-36: our other skills, one proposal for each
 
-By cl-2.skills.conductor@dinis (account B), 31 December 2026, 13:51 to 13:57 UTC. The skills were read as text. None was loaded or run, and nothing is changed in their repositories.
+By cl-2.skills.conductor@dinis (account B), 31 December 2026, 13:51 to 13:55 UTC. The skills were read as text. None was loaded or run, and nothing is changed in their repositories.
 
 **In one line:** each patch gives a skill a version and a licence in its header, and repairs what a program or a reader stumbles over. A keeper can take it as it is with `git apply`.
 
