@@ -1,0 +1,170 @@
+{
+ "about": "Plain words for one listing, written by hand. Each sentence names the entries of the listing that it stands for. make_page.py stops if one is left out, or if the listing is another one.",
+ "of_listing": "6115ab985df2cc3ba854f81420350f956068164e4523c7a8ef557850b0ed749a",
+ "what_for": "A vault is a folder that is locked with a key. Whoever has the key can open it, so people can share files through a server that can not read them. So says sgit about itself: we did not test it.",
+ "can": [
+  {
+   "say": "It runs programs on your computer, with your permissions.",
+   "covers": [
+    "tools.0",
+    "runs.0"
+   ]
+  },
+  {
+   "say": "It installs sgit and four smaller programs that sgit needs. They go into a folder of their own, and stay there afterwards.",
+   "covers": [
+    "installs.0",
+    "files_outside.0",
+    "changes.1"
+   ]
+  },
+  {
+   "say": "It uses the key of your vault, and your token. Both are also kept in the folder of the vault, and not locked away: whoever can open that folder on your computer can find them, and your agent can too.",
+   "covers": [
+    "credentials.0",
+    "files_outside.1"
+   ]
+  },
+  {
+   "say": "It sends the files of the vault to a server, dev.send.sgraph.ai, if you name no other. The skill says that they are encrypted before they leave. We did not measure that.",
+   "covers": [
+    "hosts.0",
+    "sends.0",
+    "limits.1"
+   ]
+  },
+  {
+   "say": "On the server it can make a new vault and delete one. It can also publish one, for a public site.",
+   "covers": [
+    "needs_the_person.1"
+   ]
+  },
+  {
+   "say": "What it sends stays in the vault, for everybody who has the key.",
+   "covers": [
+    "changes.0"
+   ]
+  },
+  {
+   "say": "It gets its programs from pypi.org, the public store for Python programs.",
+   "covers": [
+    "hosts.1"
+   ]
+  },
+  {
+   "say": "It does not say whether the server costs anything.",
+   "covers": [
+    "costs.0"
+   ]
+  },
+  {
+   "say": "It names two more addresses, and does not connect to them: send.sgit.ai and www.apache.org.",
+   "covers": [
+    "hosts.2",
+    "hosts.3"
+   ]
+  }
+ ],
+ "you": [
+  {
+   "say": "Type the key and the token yourself, in a terminal window that your agent does not use, and never in the chat. This keeps them out of the record of the chat. It does not hide them from your agent, which can open the folder.",
+   "covers": [
+    "needs_the_person.0"
+   ]
+  },
+  {
+   "say": "Say yes or no each time before it sends, publishes or deletes something, or makes a new vault. The skill tells your agent to ask. It is an instruction, and not a lock.",
+   "covers": [
+    "needs_the_person.1"
+   ]
+  }
+ ],
+ "checked": [
+  {
+   "say": "On 30 December 2026 an agent of our own team read all three files of the skill, and compared the list of its programs with the public store. It ran nothing. Its result: yes, this version may be on our list.",
+   "covers": [
+    "checks.0"
+   ]
+  },
+  {
+   "say": "The maker and the reader are both agents of Dinis Cruz. So this is not a check from outside.",
+   "covers": [
+    "checks.0"
+   ]
+  }
+ ],
+ "not_checked": [
+  {
+   "say": "Nobody of us used the skill, or opened a vault with it.",
+   "covers": [
+    "not_checked.0"
+   ]
+  },
+  {
+   "say": "Nobody of us tried whether it really gets and sends a vault.",
+   "covers": [
+    "not_checked.1"
+   ]
+  },
+  {
+   "say": "The program that it installs, its encryption and the server were not read. The check is only about the three files of the skill.",
+   "covers": [
+    "not_checked.2"
+   ]
+  },
+  {
+   "say": "There is an older review by its makers, of version 0.2.0. The install, the server and the version of Python have changed since then.",
+   "covers": [
+    "not_checked.3"
+   ]
+  }
+ ],
+ "know": [
+  {
+   "say": "If your agent makes a new vault, its key is printed into the record of the chat. So make a new vault yourself, in your own terminal window. The skill tells your agent to offer that.",
+   "covers": [
+    "limits.2"
+   ]
+  },
+  {
+   "say": "Keep the key somewhere else too. If the key and the folder are lost, nobody can open the vault. So says the skill.",
+   "covers": []
+  },
+  {
+   "say": "Its programs do not update by themselves. Look here now and then for a newer version of the skill.",
+   "covers": [
+    "limits.0"
+   ]
+  },
+  {
+   "say": "Some older commands of sgit are gone. If one fails, ask your agent to look at the help of sgit.",
+   "covers": [
+    "limits.3"
+   ]
+  }
+ ],
+ "who_for": "An ordinary chat is not enough for this skill. You need an agent that works in a terminal, and a vault, or a reason to make one. If you have neither, this one is not for you yet. The page still shows you how to look at a skill.",
+ "need": [
+  {
+   "say": "An agent that works in a terminal, such as Claude Code or Codex. A terminal is the window of your computer where you type commands.",
+   "covers": []
+  },
+  {
+   "say": "A computer with Python 3.11 or newer. Its maker tried the install on Linux only, not on a Mac or on Windows. Your agent can look which Python you have.",
+   "covers": [
+    "works_with",
+    "limits.4"
+   ]
+  },
+  {
+   "say": "The key of a vault. Somebody who shares a vault gives it to you, or you get one when you make a new vault.",
+   "covers": []
+  },
+  {
+   "say": "To send something: an access token, a kind of password for the server. The skill does not say where you get one.",
+   "covers": [
+    "credentials.1"
+   ]
+  }
+ ]
+}
