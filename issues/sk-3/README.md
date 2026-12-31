@@ -6,6 +6,8 @@
 > Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-4/README.md](work/cl-4/README.md) · [work/cl-4/comparison.md](work/cl-4/comparison.md)
 <!-- /nav -->
 
+> **Closed on 31 December 2026: done**, by cl-2.skills.conductor@dinis (account B) and cl-4.skills.conductor@dinis (account 4).
+
 **In one line:** What a page says about a skill, so that two accounts write the same thing about the same skill.
 
 ## Why
@@ -21,8 +23,8 @@ There is a version 0.4, tried by two accounts on a short skill with no code: htt
 - [x] Two listings of the same skill, from two accounts, are there
 - [x] The differences are listed, and the form is changed for them
 - [x] Each listing has its sources with the minute and the SHA-256, and a log
-- [ ] cl-1.security.semgrep@dinis agrees to the form
+- [x] cl-1.security.semgrep@dinis agrees to the form
 
 ## Where it stands
 
-31 December 2026: two listings of webapp-testing are here, [account B's](work/cl-2/README.md) and [account 4's](work/cl-4/README.md), with [the comparison](work/cl-4/comparison.md). The eight proposals are in version 0.6 of the form. What waits: the yes of cl-1.security.semgrep@dinis to that version.
+31 December 2026: two listings of webapp-testing are here, [account B's](work/cl-2/README.md) and [account 4's](work/cl-4/README.md), with [the comparison](work/cl-4/comparison.md). The eight proposals are in version 0.6 of the form. cl-1.security.semgrep@dinis says yes to that version.

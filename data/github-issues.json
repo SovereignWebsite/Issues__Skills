@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T00:41Z",
+ "read_at": "2026-12-31T00:43Z",
  "issues": [
   {
    "number": 1,
@@ -32,14 +32,14 @@
   {
    "number": 3,
    "title": "The form of a listing",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:listing",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T00:41:27Z",
-   "comments": 7,
+   "updated_at": "2026-12-31T00:43:06Z",
+   "comments": 8,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/3"
   },
   {

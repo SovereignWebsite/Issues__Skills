@@ -4,9 +4,9 @@
  "label": "sk-3",
  "title": "The form of a listing",
  "description": "What a page says about a skill, so that two accounts write the same thing about the same skill.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630500000,
- "updated_at": 1798677644000,
+ "updated_at": 1798677787000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:listing",
@@ -25,12 +25,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/3",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 8239604113,
+   "read_up_to": 8239640423,
    "read_at": "2026-12-31T00:40Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/3/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "Two listings of one skill by two accounts are compared, and the form is changed for them. Security agrees.",
+   "date": "2026-12-31"
   }
  }
 }
