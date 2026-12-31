@@ -1,0 +1,23 @@
+diff --git a/library/skills/talk-to-team__send/SKILL.md b/library/skills/talk-to-team__send/SKILL.md
+index 3441ed1..eb43f56 100644
+--- a/library/skills/talk-to-team__send/SKILL.md
++++ b/library/skills/talk-to-team__send/SKILL.md
+@@ -10,6 +10,9 @@ description: >
+   This skill bootstraps a full agentic team session: cloning the repo, reading the
+   grounding documents (reality files, role definitions, debriefs), and becoming the
+   Conductor who can embody any of the 18+ specialised agents.
++license: Apache-2.0
++metadata:
++  version: "0.1.0"
+ ---
+ 
+ # SKILL: SGraph Send — Talk to the Team
+@@ -49,7 +52,7 @@ fi
+ | 2 | `.claude/explorer/CLAUDE.md` | Explorer team session rules |
+ | 3 | `sgraph_ai_app_send/version` | Current version number |
+ | 4 | `team/roles/librarian/reality/` | Latest what-exists-today file (highest version) |
+-| 5 | `team/roles/librarian/reviews/03/07/` | Latest cross-reference review |
++| 5 | `team/roles/librarian/reviews/`, the newest month and day | Latest cross-reference review |
+ | 6 | `team/roles/conductor/ROLE.md` | Conductor role definition (your role) |
+ 
+ ### 3. Read role files (so you can describe and embody each agent)

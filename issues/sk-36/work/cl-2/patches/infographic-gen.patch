@@ -1,0 +1,23 @@
+diff --git a/library/skills/create-infographics/SKILL.md b/library/skills/create-infographics/SKILL.md
+index 0e2382c..83f03b6 100644
+--- a/library/skills/create-infographics/SKILL.md
++++ b/library/skills/create-infographics/SKILL.md
+@@ -1,6 +1,9 @@
+ ---
+ name: infographic-gen
+ description: "Use this skill whenever the user wants to create infographics, slide decks, visual presentations, or image-based content using the SGraph infographic generator API. Triggers include: any mention of 'infographic', 'slide deck', 'slides', 'visual summary', 'presentation images', 'deck from document', 'generate slides', or requests to turn a document/brief into visual slides or infographics. Also triggers when the user mentions 'dev.tools.sgraph.ai', 'infographic-gen', or 'OpenRouter' in the context of image generation. Use this skill even if the user just says 'make me a deck' or 'visualise this document' — anything that implies AI-generated infographic images. Do NOT use for standard PowerPoint (.pptx) creation without AI image generation, or for diagrams/charts that can be handled by code-based visualisation tools."
++license: Apache-2.0
++metadata:
++  version: "0.1.0"
+ ---
+ 
+ # SKILL: infographic-gen — AI Infographic & Slide Deck Generator
+@@ -26,7 +29,7 @@ python3.12 -m venv /tmp/venv312
+ /tmp/venv312/bin/python -m playwright install --with-deps chromium
+ 
+ # sgit (encrypted vaults) + PDF tools
+-pip3 install sgit-ai reportlab Pillow --break-system-packages -q
++pip3 install sgit-ai==0.27.0 reportlab Pillow --break-system-packages -q
+ ```
+ 
+ Then create the proxy helper — Chromium MUST use this (it ignores `HTTPS_PROXY` env var):
