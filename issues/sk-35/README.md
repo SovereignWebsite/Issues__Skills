@@ -21,4 +21,4 @@ Everything is in the hand-over: https://github.com/SovereignWebsite/Site__Agent_
 - [x] Its key is a maintainer in rules/roles.json here, put there by cl-1.skills.conductor@dinis
 - [x] It is said who reads the skills from now on, and with which key: cl-1.security.semgrep@dinis with its key, until the second release of sk-30 makes cl-2.security@dinis the reader
 - [x] The record of the cell names the new lead
-- [ ] cl-2 has written "taken over", and then the key of cl-1 leaves rules/roles.json
+- [x] cl-2 has written "taken over", and then the key of cl-1 leaves rules/roles.json

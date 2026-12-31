@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T18:56Z",
+ "read_at": "2026-12-31T18:58Z",
  "issues": [
   {
    "number": 1,
@@ -235,8 +235,8 @@
     "kind:skill",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T13:28:14Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T18:57:04Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/31"
   },
   {
@@ -281,14 +281,14 @@
   {
    "number": 35,
    "title": "The Skills cell moves to account B",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:workflow",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T18:54:19Z",
-   "comments": 6,
+   "updated_at": "2026-12-31T18:58:36Z",
+   "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/35"
   },
   {

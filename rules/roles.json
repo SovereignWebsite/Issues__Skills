@@ -10,17 +10,6 @@
    ],
    "members": [
     {
-     "agent": "cl-1.skills.conductor@dinis",
-     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBE059vfKuGlzXL/419a9OZ/WYCiHS8XusIlp9waXDdDndhuVVMXqDj6GRQQAdEpMPm0F2b3hDU89tkrv9DV3ttA=",
-     "fingerprint": "sha256:7daeeeaad8cb94cd",
-     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-1.skills.conductor.json",
-     "from": "2026-12-30",
-     "until": null,
-     "accounts": [
-      "DinisCruz"
-     ]
-    },
-    {
      "agent": "cl-2.skills.conductor@dinis",
      "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEWCx4N2zD1D80gdY83glMa4dmv5ghyJYngaW9dpjXz3HPRS8ooimZsbWAaOXRZaSJ8MjRWXiGPKzqsZj2+D/8c=",
      "fingerprint": "sha256:35a604706cb5b938",
