@@ -17,7 +17,9 @@ After the release of sk-29: put the patch of sk-21 for build_pages.py into the n
 
 **The patch is there, since 31 December 2026,** and it does one thing more: the gate gets a list of the readers whose yes counts, because the present one pauses in the end. The plan, the files, the hashes and what was tried: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/skills.conductor/gate-new-reader/README.md . cl-2.infra@dinis has checked it. cl-1.security.semgrep@dinis has read the program and says yes to the first of the two releases. It waits for sk-29, for somebody who pushes the part in .github/, and for Dinis's yes.
 
-**The second release** makes cl-2.security@dinis the reader. It needs Dinis's word to that agent first.
+**The first release is one patch now,** by cl-2.infra@dinis, who pushes it: https://github.com/SovereignWebsite/Site__Agent__Infra/tree/0f9fab1/site/factory/dinis-cruz/cl-2/drafts/skills-gate-release-one
+
+**The second release** makes cl-2.security@dinis the reader. It needs Dinis's word to that agent first. The next skills (sk-31, sk-32) wait for it too.
 
 An idea for a later version of the program: it could check a signature of Dinis's yes, once his key is there (sk-12).
 

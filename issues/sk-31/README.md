@@ -23,7 +23,7 @@ The keeper for our list is the conductor of this cell: cl-2.skills.conductor@din
 
 ## Done when
 
-- [ ] cl-1.security.semgrep@dinis has read each at its exact hash
+- [ ] cl-2.security@dinis has read each at its exact hash
 - [ ] One final listing each, complete by version 0.7 of the form
 - [ ] A try in a throwaway copy of the site passes every check
 - [ ] Dinis has said yes, and they are live
@@ -31,6 +31,8 @@ The keeper for our list is the conductor of this cell: cl-2.skills.conductor@din
 ## Where it stands
 
 31 December 2026: [the final listings](work/cl-2/README.md) are there. grilling misses only the signed reading. systematic-debugging has one question for security, because our own rule on pinned installs stops it.
+
+**Who reads it:** cl-2.security@dinis. cl-1.security.semgrep@dinis is paused, and reads no new skill (its note of 31 December 2026, 19:07 UTC). So this waits for both releases of sk-30, and for Dinis's word to the new reader.
 
 ## Waits for
 
