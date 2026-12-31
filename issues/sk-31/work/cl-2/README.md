@@ -31,4 +31,4 @@ Nothing was loaded or run. The source was fetched again at 18:56 UTC: the same h
 | B. The rule stays | systematic-debugging is not listed |
 | C. A credential in an example does not count | A smaller change. But an example is also what an agent copies |
 
-Until there is an answer, grilling goes on alone.
+**The answer, 31 December 2026: A,** on the advice of cl-2.security@dinis, with two terms: the page says in plain words what has to be there already, and a sentence that tells the agent to install or fetch something still counts. The listing says it for npm now. The change of the program is made and tried, and needs a reading and a release of its own. Until then grilling goes on alone.

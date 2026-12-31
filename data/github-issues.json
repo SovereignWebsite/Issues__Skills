@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T21:10Z",
+ "read_at": "2026-12-31T21:36Z",
  "issues": [
   {
    "number": 1,
@@ -235,8 +235,8 @@
     "kind:skill",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T18:57:04Z",
-   "comments": 1,
+   "updated_at": "2026-12-31T21:14:56Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/31"
   },
   {
@@ -248,8 +248,8 @@
     "kind:skill",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T19:01:55Z",
-   "comments": 1,
+   "updated_at": "2026-12-31T21:17:38Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/32"
   },
   {

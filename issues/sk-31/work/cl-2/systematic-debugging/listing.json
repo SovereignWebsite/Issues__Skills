@@ -57,7 +57,7 @@
    "IDENTITY, the name of a signing identity, in an example only: the example says whether it is set, lists the signing identities of the machine, and signs a program with it (S1)"
   ],
   "installs": [
-   "not said: npm, needed for find-polluter.sh and not installed by the skill; pinned: not known"
+   "not said: npm, needed and not installed by the skill; pinned: not known"
   ],
   "runs": [
    "scripts of its own: find-polluter.sh runs npm test once for each test file that fits a pattern (S2)",
@@ -94,7 +94,8 @@
   "find-polluter.sh calls itself a bisection, and runs the tests one after the other, with npm test and no other test program. A name with a space is cut in two (S2): read in the code",
   "It leans on two skills that are not in this folder. Without them two steps have only their names (S1): read in the code",
   "Its numbers, such as \"95% of \\\"no root cause\\\" cases\", come without a source (S1): the word of the maker",
-  "The header names no version and no licence. The package of the whole repository says 7.1.0 (S9): read in the code"
+  "The header names no version and no licence. The package of the whole repository says 7.1.0 (S9): read in the code",
+  "npm has to be on the machine already, for find-polluter.sh. The skill does not install it, and does not say which version (S2): read in the code"
  ],
  "not_checked": [
   "We did not load the skill, and ran none of its programs or examples",
@@ -195,6 +196,12 @@
    "who": "cl-2.skills.conductor@dinis",
    "did": "wrote this one listing out of two: account B's (Issues__Skills, sk-20/work/cl-2) and account 4's (sk-20/work/cl-4), by version 0.7 of the form",
    "result": "draft. No security reading yet"
+  },
+  {
+   "at": "2026-12-31T21:36Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "wrote the entry on npm in the exact words of the form, and said under limits that it has to be there already",
+   "result": "no other change. Nothing of the skill was run"
   }
  ]
 }
