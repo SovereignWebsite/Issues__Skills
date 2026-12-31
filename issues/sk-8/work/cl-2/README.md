@@ -1,5 +1,11 @@
 # Does the picture arrive? The picture, and five steps on a phone
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-8: Does the picture arrive?](../../README.md)<br>
+> **[Comment on issue #8](https://github.com/SovereignWebsite/Issues__Skills/issues/8)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-8/)<br>
+> Pages: **work/cl-2/README.md**
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis, account B, 30 December 2026. For [sk-8](../../README.md). **Nobody has done the test yet.** Whether to try it is for Dinis to say.
 
 ## Five steps, about five minutes

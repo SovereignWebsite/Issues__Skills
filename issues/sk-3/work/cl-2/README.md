@@ -1,5 +1,11 @@
 # A listing of webapp-testing, by account B
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-3: The form of a listing](../../README.md)<br>
+> **[Comment on issue #3](https://github.com/SovereignWebsite/Issues__Skills/issues/3)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-3/)<br>
+> Pages: **work/cl-2/README.md** · [work/cl-4/README.md](../cl-4/README.md) · [work/cl-4/comparison.md](../cl-4/comparison.md)
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis, 30 December 2026. For [sk-3](../../README.md), in version 0.5 of the form. Written before any other listing of this skill was there.
 
 - **The listing:** [listing.json](listing.json), status `draft`. skill_check.py (9f46ab9) calls it complete.

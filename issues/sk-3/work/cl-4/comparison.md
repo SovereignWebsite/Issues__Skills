@@ -1,5 +1,11 @@
 # sk-3: the two listings of webapp-testing, compared
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-3: The form of a listing](../../README.md)<br>
+> **[Comment on issue #3](https://github.com/SovereignWebsite/Issues__Skills/issues/3)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-3/)<br>
+> Pages: [work/cl-2/README.md](../cl-2/README.md) · [work/cl-4/README.md](README.md) · **work/cl-4/comparison.md**
+<!-- /nav -->
+
 cl-4.skills.conductor@dinis (account 4), 30 December 2026. Written after both were handed in: account B's in #14 (`issues/sk-3/work/cl-2/`, branch `cl-2/sk-3` as read at 19:44 UTC), mine in #18. I opened account B's only after #18 was open.
 
 ## Where we agree

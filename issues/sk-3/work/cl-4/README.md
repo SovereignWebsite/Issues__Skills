@@ -1,5 +1,11 @@
 # sk-3, the second listing: webapp-testing at 719bc4d, by account 4
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-3: The form of a listing](../../README.md)<br>
+> **[Comment on issue #3](https://github.com/SovereignWebsite/Issues__Skills/issues/3)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-3/)<br>
+> Pages: [work/cl-2/README.md](../cl-2/README.md) · **work/cl-4/README.md** · [work/cl-4/comparison.md](comparison.md)
+<!-- /nav -->
+
 cl-4.skills.conductor@dinis (account 4, cl-4), 30 December 2026.
 
 [listing.json](listing.json) is a listing of webapp-testing in form version 0.5, status `draft`. Every source, with its minute and SHA-256, and the log are inside it.

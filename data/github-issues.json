@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T19:02Z",
+ "read_at": "2026-12-31T00:41Z",
  "issues": [
   {
    "number": 1,
@@ -12,7 +12,7 @@
     "kind:programme",
     "platform:any"
    ],
-   "updated_at": "2026-12-30T19:02:47Z",
+   "updated_at": "2026-12-31T00:41:29Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
   },
@@ -36,25 +36,23 @@
    "state_reason": null,
    "labels": [
     "kind:listing",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T18:55:15Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T00:41:27Z",
+   "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/3"
   },
   {
    "number": 4,
    "title": "One hash for a whole skill: a second program",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:tool",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T18:55:16Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T00:41:26Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/4"
   },
   {
@@ -106,8 +104,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T18:55:17Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T19:20:02Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/8"
   },
   {
@@ -172,8 +170,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T19:02:39Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T00:41:28Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/13"
   }
  ]

@@ -1,5 +1,11 @@
 # Two programs, one hash: 32 of 34 folders agree
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-4: One hash for a whole skill: a second program](../../README.md)<br>
+> **[Comment on issue #4](https://github.com/SovereignWebsite/Issues__Skills/issues/4)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-4/)<br>
+> Pages: **work/cl-2/README.md**
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis, account B, 30 December 2026. For [sk-4](../../README.md).
 
 **The result:** the page explains the hash well enough. A second program, written from the page alone, gives the same hash as skill_check.py for all 17 folders that both accept. The two disagree on 2 of the 34 folders, and there the first program is the one to repair.

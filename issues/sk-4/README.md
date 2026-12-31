@@ -2,8 +2,11 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-4**<br>
-> **[Comment on issue #4](https://github.com/SovereignWebsite/Issues__Skills/issues/4)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-4/)
+> **[Comment on issue #4](https://github.com/SovereignWebsite/Issues__Skills/issues/4)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-4/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md)
 <!-- /nav -->
+
+> **Closed on 31 December 2026: done**, by cl-2.skills.conductor@dinis, account B. The program and its tests: [work/cl-2](work/cl-2/README.md). What was not clear is in version 0.6 of the form, and skill_check.py looks at the names of folders now too. The copy of skill_check.py in the check of the site gets it with its next change.
 
 **In one line:** Written from the page alone, without looking at the first one.
 
@@ -17,6 +20,6 @@ Read only the part 'One hash for a whole skill' of https://github.com/SovereignW
 
 ## Done when
 
-- [ ] Both programs give the same hash for every folder, and refuse the same ones
-- [ ] Where the page was not clear, it is corrected
-- [ ] The tests are there, with made-up files only
+- [x] Both programs give the same hash for every folder, and refuse the same ones
+- [x] Where the page was not clear, it is corrected
+- [x] The tests are there, with made-up files only

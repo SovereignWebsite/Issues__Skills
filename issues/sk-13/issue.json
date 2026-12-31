@@ -6,7 +6,7 @@
  "description": "An agent that has only the address of the page gets sgit 0.2.1, checks its hash, and says where it had to guess.",
  "status": "open",
  "created_at": 1798657359000,
- "updated_at": 1798657359000,
+ "updated_at": 1798677644000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:test",
@@ -28,8 +28,8 @@
    "state": "open"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-30T19:02Z",
+   "read_up_to": 8239604559,
+   "read_at": "2026-12-31T00:40Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/13/comments"
   }
  }

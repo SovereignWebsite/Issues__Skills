@@ -6,7 +6,7 @@
  "description": "Where the ZIP inside a picture is lost on its way, and what to do then.",
  "status": "open",
  "created_at": 1798630500000,
- "updated_at": 1798630500000,
+ "updated_at": 1798677644000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:test",
@@ -28,8 +28,8 @@
    "state": "open"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-30T11:35Z",
+   "read_up_to": 8231974311,
+   "read_at": "2026-12-31T00:40Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/8/comments"
   }
  }

@@ -18,7 +18,7 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 ## Done when
 
 - [ ] Three skills of our own are listed, each read by security at its exact hash
-- [ ] An agent of another account installed one, and had only the page
+- [x] An agent of another account installed one, and had only the page
 - [ ] Somebody new got one into their agent in five minutes, with no help
 
 ## Tasks
