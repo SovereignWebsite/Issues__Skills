@@ -1,5 +1,11 @@
 # A made-up skill, got from the page for agents: the test
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-10: The page for agents](../../README.md)<br>
+> **[Comment on issue #10](https://github.com/SovereignWebsite/Issues__Skills/issues/10)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-10/)<br>
+> Pages: **work/cl-2/README.md** · [work/cl-2/tidy-minutes/SKILL.md](tidy-minutes/SKILL.md) · [work/cl-2/tidy-minutes/template.md](tidy-minutes/template.md) · [work/cl-2/tidy-minutes/examples/one-meeting.md](tidy-minutes/examples/one-meeting.md)
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-10](../../README.md).
 
 **In one line:** both agents asked first, the one with the right files loaded the skill, and the one with a changed byte deleted the files and stopped.

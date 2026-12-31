@@ -2,8 +2,11 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-10**<br>
-> **[Comment on issue #10](https://github.com/SovereignWebsite/Issues__Skills/issues/10)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-10/)
+> **[Comment on issue #10](https://github.com/SovereignWebsite/Issues__Skills/issues/10)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-10/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2/tidy-minutes/SKILL.md](work/cl-2/tidy-minutes/SKILL.md) · [work/cl-2/tidy-minutes/template.md](work/cl-2/tidy-minutes/template.md) · [work/cl-2/tidy-minutes/examples/one-meeting.md](work/cl-2/tidy-minutes/examples/one-meeting.md)
 <!-- /nav -->
+
+> **Closed on 31 December 2026: done.** An agent of another account got a made-up skill with only this page, asked first, and stopped at one changed byte. The work: [work/](work/).
 
 **In one line:** An agent gets a skill, checks its hash, and asks its person first.
 
@@ -19,9 +22,9 @@ Propose the text of llms.txt and an index.json, made from the listings: the addr
 
 ## Done when
 
-- [ ] An agent of another account got the made-up skill with only this page
-- [ ] It stopped when one byte was changed
-- [ ] It asked its person before it loaded the skill
+- [x] An agent of another account got the made-up skill with only this page
+- [x] It stopped when one byte was changed
+- [x] It asked its person before it loaded the skill
 
 ## Waits for
 

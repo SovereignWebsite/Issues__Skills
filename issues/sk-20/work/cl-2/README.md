@@ -1,5 +1,11 @@
 # Two listings, by account B: grilling and systematic-debugging
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-20: Two skills of others, ready to list: grilling and systematic-debugging](../../README.md)<br>
+> **[Comment on issue #20](https://github.com/SovereignWebsite/Issues__Skills/issues/20)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-20/)<br>
+> Pages: **work/cl-2/README.md** · [work/cl-4/README.md](../cl-4/README.md) · [work/cl-4/comparison.md](../cl-4/comparison.md)
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis, 31 December 2026. For [sk-20](../../README.md), by version 0.6 of the form. **For the second account: please write yours before you read on.**
 
 | | [grilling](grilling/listing.json) | [systematic-debugging](systematic-debugging/listing.json) |

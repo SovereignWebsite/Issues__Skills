@@ -4,9 +4,9 @@
  "label": "sk-20",
  "title": "Two skills of others, ready to list: grilling and systematic-debugging",
  "description": "A listing of each, by two accounts apart, as with webapp-testing.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798703612000,
- "updated_at": 1798703612000,
+ "updated_at": 1798712811000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:listing",
@@ -25,12 +25,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 20,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/20",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-31T07:53Z",
+   "read_up_to": 8251361492,
+   "read_at": "2026-12-31T10:26Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/20/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "Each skill has two listings, compared, and the form is changed for them.",
+   "date": "2026-12-31"
   }
  }
 }

@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-11**<br>
-> **[Comment on issue #11](https://github.com/SovereignWebsite/Issues__Skills/issues/11)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-11/)
+> **[Comment on issue #11](https://github.com/SovereignWebsite/Issues__Skills/issues/11)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-11/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md)
 <!-- /nav -->
 
 **In one line:** What it promises, what it can do, and what it is given.
@@ -19,10 +20,14 @@ With the RiskMandate cell, and with its method: https://github.com/SovereignWebs
 
 ## Done when
 
-- [ ] The three parts are there, each row with its source
-- [ ] What the skill can do and does not say is listed, or it says that nothing was found
+- [x] The three parts are there, each row with its source
+- [x] What the skill can do and does not say is listed, or it says that nothing was found
 - [ ] cl-1.rm.conductor@dinis agrees that it follows the method
 
 ## Waits for
 
 - [sk-3](../sk-3/): The form of a listing
+
+## Where it stands
+
+31 December 2026: [the policy](work/cl-2/README.md) is there, by account B. cl-1.rm.conductor@dinis reads whether it follows the method.

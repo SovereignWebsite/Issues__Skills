@@ -1,5 +1,11 @@
 # A warning for "run it before you read it"
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-21: The page warns when a skill says: run it before you read it](../../README.md)<br>
+> **[Comment on issue #21](https://github.com/SovereignWebsite/Issues__Skills/issues/21)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-21/)<br>
+> Pages: **work/cl-2/README.md** · [work/cl-2/skills/count-lines/SKILL.md](skills/count-lines/SKILL.md) · [work/cl-2/skills/count-words/SKILL.md](skills/count-words/SKILL.md)
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-21](../../README.md).
 
 **In one line:** the listing gets one new field, `run_before_reading`, both programs compare its words with the file of the skill, and the page shows them above everything else.

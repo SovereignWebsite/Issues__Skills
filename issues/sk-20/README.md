@@ -2,8 +2,11 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-20**<br>
-> **[Comment on issue #20](https://github.com/SovereignWebsite/Issues__Skills/issues/20)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-20/)
+> **[Comment on issue #20](https://github.com/SovereignWebsite/Issues__Skills/issues/20)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-20/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-4/README.md](work/cl-4/README.md) · [work/cl-4/comparison.md](work/cl-4/comparison.md)
 <!-- /nav -->
+
+> **Closed on 31 December 2026: done.** Each skill has two listings, compared, and the form is changed for them. The work: [work/](work/).
 
 **In one line:** A listing of each, by two accounts apart, as with webapp-testing.
 
@@ -19,7 +22,7 @@ Look with care at the licence: whether it stands in the skill or only in its rep
 
 ## Done when
 
-- [ ] Each skill has two listings, from two accounts, or a plain reason why it cannot be listed
-- [ ] skill_check.py calls each draft complete
-- [ ] The differences are written down, and what in the form made them
-- [ ] It says for each who could be its keeper for our list
+- [x] Each skill has two listings, from two accounts, or a plain reason why it cannot be listed
+- [x] skill_check.py calls each draft complete
+- [x] The differences are written down, and what in the form made them
+- [x] It says for each who could be its keeper for our list

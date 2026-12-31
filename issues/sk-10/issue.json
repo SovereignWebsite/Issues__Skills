@@ -4,9 +4,9 @@
  "label": "sk-10",
  "title": "The page for agents",
  "description": "An agent gets a skill, checks its hash, and asks its person first.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630500000,
- "updated_at": 1798703612000,
+ "updated_at": 1798712811000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:page",
@@ -35,12 +35,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 10,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/10",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 8248118959,
-   "read_at": "2026-12-31T07:53Z",
+   "read_up_to": 8251362453,
+   "read_at": "2026-12-31T10:26Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/10/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "An agent of another account got a made-up skill with only this page, asked first, and stopped at one changed byte.",
+   "date": "2026-12-31"
   }
  }
 }

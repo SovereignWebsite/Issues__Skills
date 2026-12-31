@@ -6,7 +6,7 @@
  "description": "What it promises, what it can do, and what it is given.",
  "status": "open",
  "created_at": 1798630500000,
- "updated_at": 1798703612000,
+ "updated_at": 1798712811000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:listing",
@@ -33,8 +33,8 @@
    "state": "open"
   },
   "github_comments": {
-   "read_up_to": 8248119839,
-   "read_at": "2026-12-31T07:53Z",
+   "read_up_to": 8251365305,
+   "read_at": "2026-12-31T10:26Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/11/comments"
   }
  }

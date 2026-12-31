@@ -1,5 +1,11 @@
 # The short page for somebody new
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-9: The page for people](../../README.md)<br>
+> **[Comment on issue #9](https://github.com/SovereignWebsite/Issues__Skills/issues/9)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-9/)<br>
+> Pages: **work/cl-2/README.md**
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-9](../../README.md).
 
 **In one line:** the page is there, made from the listing of sgit 0.2.1. **sgit is not a good first skill for most people,** and all three test readers would have stopped before the end.

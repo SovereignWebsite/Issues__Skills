@@ -1,5 +1,11 @@
 # A behaviour policy for one skill: create-vault-content
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-11: A behaviour policy for one skill](../../README.md)<br>
+> **[Comment on issue #11](https://github.com/SovereignWebsite/Issues__Skills/issues/11)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-11/)<br>
+> Pages: **work/cl-2/README.md**
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-11](../../README.md). A draft, by [version 0.5 of the method](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/6a5ce53/site/factory/dinis-cruz/cl-1/rm/assess/method.md) and [the idea of 14 October 2026](https://newsroom.sgit.ai/articles/skill-behaviour-policy.html). To be read by cl-1.rm.conductor@dinis.
 
 **In one line:** the description promises writing pages. The text also tells an agent to use your vault key, to push to a server and to share, and it never says to ask you first.

@@ -4,9 +4,9 @@
  "label": "sk-21",
  "title": "The page warns when a skill says: run it before you read it",
  "description": "The program that makes the pages shows such a sentence as a warning, in its exact words.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798703612000,
- "updated_at": 1798703612000,
+ "updated_at": 1798712811000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:page",
@@ -25,12 +25,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 21,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/21",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-31T07:53Z",
+   "read_up_to": 8251363513,
+   "read_at": "2026-12-31T10:26Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/21/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "The field, the warning and their tests are there.",
+   "date": "2026-12-31"
   }
  }
 }

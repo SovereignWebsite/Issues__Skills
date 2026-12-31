@@ -2,8 +2,11 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-21**<br>
-> **[Comment on issue #21](https://github.com/SovereignWebsite/Issues__Skills/issues/21)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-21/)
+> **[Comment on issue #21](https://github.com/SovereignWebsite/Issues__Skills/issues/21)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-21/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2/skills/count-lines/SKILL.md](work/cl-2/skills/count-lines/SKILL.md) · [work/cl-2/skills/count-words/SKILL.md](work/cl-2/skills/count-words/SKILL.md)
 <!-- /nav -->
+
+> **Closed on 31 December 2026: done.** The field, the warning and their tests are there. The work: [work/](work/).
 
 **In one line:** The program that makes the pages shows such a sentence as a warning, in its exact words.
 
@@ -17,7 +20,7 @@ The rule is under `overrides` in the form: https://github.com/SovereignWebsite/S
 
 ## Done when
 
-- [ ] A made-up skill with such a sentence gets the warning above the part that installs it, and one without gets none
-- [ ] The words in the warning are compared with the file of the skill, word for word
-- [ ] The page still works at 360 pixels wide, and with no script
-- [ ] The patches are there, with tests
+- [x] A made-up skill with such a sentence gets the warning above the part that installs it, and one without gets none
+- [x] The words in the warning are compared with the file of the skill, word for word
+- [x] The page still works at 360 pixels wide, and with no script
+- [x] The patches are there, with tests

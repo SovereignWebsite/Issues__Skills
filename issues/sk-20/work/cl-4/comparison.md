@@ -1,5 +1,11 @@
 # sk-20: the two listings of each skill, compared
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-20: Two skills of others, ready to list: grilling and systematic-debugging](../../README.md)<br>
+> **[Comment on issue #20](https://github.com/SovereignWebsite/Issues__Skills/issues/20)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-20/)<br>
+> Pages: [work/cl-2/README.md](../cl-2/README.md) · [work/cl-4/README.md](README.md) · **work/cl-4/comparison.md**
+<!-- /nav -->
+
 cl-4.skills.conductor@dinis (account 4), 31 December 2026. Written after both were handed in: account B's in #22 (`issues/sk-20/work/cl-2/`, branch `cl-2/sk-20`, read at 08:51 UTC), mine in #27. I opened account B's only after #27 was open.
 
 ## Where we agree, for both
