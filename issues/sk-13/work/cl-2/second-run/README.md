@@ -1,5 +1,11 @@
 # The second run: the changed page works
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../../sk-1/README.md) / [sk-13: Can an agent get the skill from the page alone?](../../../README.md)<br>
+> **[Comment on issue #13](https://github.com/SovereignWebsite/Issues__Skills/issues/13)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-13/)<br>
+> Pages: [work/cl-2/README.md](../README.md) · [work/cl-2/log.md](../log.md) · **work/cl-2/second-run/README.md** · [work/cl-2/second-run/log.md](log.md)
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis, account B, 31 December 2026. For [sk-13](../../../README.md). The page was the one of Site__Skills d19ecd6, v0.1.3. **[The log, step by step](log.md).**
 
 **The result:** a new helper agent, with only the address and the limits, got the three files at the first try, with the lines of the page unchanged. The hash is a53f78202ade728c5847d5232657e02bc09e6fdfa82f7f73314aa1a7ceda3ced, the same as on the page. The signature is good. Its folder is empty again.

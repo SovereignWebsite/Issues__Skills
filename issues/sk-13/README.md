@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-13**<br>
 > **[Comment on issue #13](https://github.com/SovereignWebsite/Issues__Skills/issues/13)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-13/)<br>
-> Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2/log.md](work/cl-2/log.md)
+> Pages: [work/cl-2/README.md](work/cl-2/README.md) · [work/cl-2/log.md](work/cl-2/log.md) · [work/cl-2/second-run/README.md](work/cl-2/second-run/README.md) · [work/cl-2/second-run/log.md](work/cl-2/second-run/log.md)
 <!-- /nav -->
 
 **In one line:** An agent that has only the address of the page gets sgit 0.2.1, checks its hash, and says where it had to guess.

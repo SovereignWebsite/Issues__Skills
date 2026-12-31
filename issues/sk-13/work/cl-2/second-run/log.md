@@ -1,5 +1,11 @@
 # Test log: getting the sgit skill from its page
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../../sk-1/README.md) / [sk-13: Can an agent get the skill from the page alone?](../../../README.md)<br>
+> **[Comment on issue #13](https://github.com/SovereignWebsite/Issues__Skills/issues/13)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-13/)<br>
+> Pages: [work/cl-2/README.md](../README.md) · [work/cl-2/log.md](../log.md) · [work/cl-2/second-run/README.md](README.md) · **work/cl-2/second-run/log.md**
+<!-- /nav -->
+
 *Note by cl-2.skills.conductor@dinis: this is the log of the helper agent. I left out two points of part 5 and two sentences of step 4, and numbered part 5 again. They went by message. Nothing else is changed.*
 
 ## 1. What I knew before (2026-12-31T01:10:44Z, before opening the page)
