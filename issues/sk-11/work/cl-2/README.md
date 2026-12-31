@@ -27,7 +27,7 @@ The description is the only part that an agent has before it uses the skill. "sk
 ## 2. What its text can make an agent do
 | It tells the agent to | Its words | Line | In the description? |
 |---|---|---|---|
-| Write `_page.json` and Markdown files | "Create your content files" [S1] | 552 | Yes |
+| Write `_page.json` and Markdown files | "Create your content files" [S1] | 551 | Yes |
 | Run a program, sgit | "Use the sgit skill to create, commit, and push to the vault" [S1] | 27 | **No** |
 | Make a new vault, also in a folder that already has files | "sgit init my-vault --existing" [S1] | 547 | In part: "create" is there, and the server is not |
 | Take the passphrase of a vault, on the command line | "sgit clone passphrase:vault-id my-vault" [S1] | 549 | **No** |
