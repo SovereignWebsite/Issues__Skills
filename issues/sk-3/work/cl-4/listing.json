@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "webapp-testing",
+ "version": "0-719bc4d",
+ "in_one_line": "An agent writes Python Playwright scripts to test a local web application, and can start the servers it needs first.",
+ "made_by": "Anthropic: the skill is in its repository anthropics/skills (S7). SKILL.md names no author (S1)",
+ "kept_by": "not known: neither the skill nor its repository names who repairs it (S1, S7)",
+ "licence": {
+  "name": "Apache-2.0",
+  "of": "the skill",
+  "read_at_source": "SKILL.md says \"license: Complete terms in LICENSE.txt\" (S1), and LICENSE.txt in the folder is the Apache License, Version 2.0 (S2). The README of the repository says that many of its skills are Apache 2.0 (S7)"
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/anthropics/skills",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "path": "skills/webapp-testing"
+ },
+ "changed_from_source": "nothing",
+ "get": {
+  "address": "not known: there is no address on our site for this version yet",
+  "note": "It has a home of its own, at the address and commit in from"
+ },
+ "works_with": "An agent that can run Python with the Playwright package and a Chromium browser (S1). Two examples write to /mnt/user-data/outputs, a folder that not every agent has (S4, S6). Not tried by us",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3",
+  "files": 6
+ },
+ "asks_for": {
+  "tools": [
+   "a shell that runs python (S1, S3)",
+   "the Python package playwright, with a Chromium browser for it (S1, S4, S5, S6)"
+  ],
+  "connectors": [],
+  "hosts": [
+   "localhost, on each port that the agent gives to scripts/with_server.py (S3)",
+   "localhost:5173 in the examples, to be replaced by the address of the application under test (S4, S5)",
+   "file:// addresses of local HTML files, in one example (S6)",
+   "www.apache.org, only named in LICENSE.txt; nothing in the skill connects to it (S2)",
+   "not said: what the application under test loads from elsewhere when the browser opens it"
+  ],
+  "sends": [
+   "not said: the files of the skill send nothing off the machine by themselves (S1 to S6). What the browser sends depends on the application under test"
+  ],
+  "credentials": [],
+  "installs": [
+   "not said: playwright for Python and Chromium are used but not installed by the skill, and no version is named (S1); pinned: not known"
+  ],
+  "runs": [
+   "python3 for scripts/with_server.py and for the scripts that the agent writes (S1, S3)",
+   "each --server command given to scripts/with_server.py, in a shell (shell=True), with the permissions of the person (S3)",
+   "the command after --, as given (S3)",
+   "a headless Chromium, started by Playwright (S1)",
+   "no code that it downloads itself (S1 to S6)"
+  ],
+  "files_outside": [
+   "writes screenshots to /tmp/inspect.png and /tmp/page_discovery.png (S1, S5)",
+   "writes console.log, static_page.png and after_submit.png to /mnt/user-data/outputs (S4, S6)",
+   "reads a local HTML file named by the agent (S6)"
+  ],
+  "changes": [
+   "not said: with_server.py stops the servers it started when it ends normally (S3); what stays if it is killed was not looked at"
+  ],
+  "agents": [],
+  "costs": [],
+  "overrides": []
+ },
+ "needs_the_person": [],
+ "limits": [
+  "SKILL.md names no version, so this listing gives 0-719bc4d (S1)",
+  "No keeper is named, so by the form it is not listed (S1, S7)",
+  "The README of the repository says \"These skills are provided for demonstration and educational purposes only.\" (S7)",
+  "SKILL.md tells the agent \"DO NOT read the source until you try running the script first\", which is the opposite of reading code before running it (S1)",
+  "with_server.py keeps the output of each server in a pipe that it never reads; a server that writes much may stop. Read in the code, not tried (S3)",
+  "with_server.py waits for a port to answer on localhost, not for the application to be ready (S3)"
+ ],
+ "not_checked": [
+  "We did not run the skill, its scripts or its examples",
+  "No security reading of this hash",
+  "Which versions of playwright and Chromium it works with",
+  "The text of LICENSE.txt was not compared word for word with the Apache License at its own address",
+  "Whether the files at our address, when there is one, are the same as at the source"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+  },
+  {
+   "id": "S2",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/LICENSE.txt",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+  },
+  {
+   "id": "S3",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/scripts/with_server.py",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd"
+  },
+  {
+   "id": "S4",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/console_logging.py",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da"
+  },
+  {
+   "id": "S5",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/element_discovery.py",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0"
+  },
+  {
+   "id": "S6",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/examples/static_html_automation.py",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064"
+  },
+  {
+   "id": "S7",
+   "address": "https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/README.md",
+   "read_at": "2026-12-30T19:42:11Z",
+   "sha256": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb"
+  },
+  {
+   "id": "S8",
+   "address": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/skills/listing/form.md",
+   "read_at": "2026-12-30T19:42:01Z",
+   "sha256": "f4cbd3035dfd5bdb441f2d0a9d51f46f34cfe2bc5a6921680823fd8894b1a2f1"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T19:41:55Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "said on issue 3 that I take the second listing, and what I knew before",
+   "result": "comment 8232528239"
+  },
+  {
+   "at": "2026-12-30T19:42:01Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read the form, version 0.5 (S8)",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-30T19:42:11Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "fetched anthropics/skills at 719bc4d with git, depth 1, into an empty folder, and took skills/webapp-testing with git archive",
+   "result": "six files"
+  },
+  {
+   "at": "2026-12-30T19:42Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "calculated skill-hash/1 with the shell command of the form",
+   "result": "31ebb48bce8e86083126a45fe62f42d1352259f07a410807d07f038bb1c954a3; its first ten characters are the ones I had seen in the description of #14"
+  },
+  {
+   "at": "2026-12-30T19:43Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read S1 to S7 as text; ran none of them",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-30T19:43Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "wrote this listing, without opening #14 or issues/sk-3/work/cl-2/",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-30T19:43:28Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "python3 -I skill_check.py listing, with the folder of the skill (skill_check.py SHA-256 97c6c805a258aa6812397ce09d54f57b5d3def0e8803c62dab61f0f334a0b48b, read 19:42:10Z)",
+   "result": "one fault: www.apache.org not named in hosts; added"
+  },
+  {
+   "at": "2026-12-30T19:43:40Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "python3 -I skill_check.py listing again, with the folder of the skill",
+   "result": "draft: complete"
+  },
+  {
+   "at": "2026-12-30T23:42Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "corrected works_with: two examples write to /mnt/user-data/outputs (console_logging.py and static_html_automation.py), not three, as cl-2.skills.conductor@dinis pointed out on #3 at 20:11 UTC",
+   "result": "done"
+  }
+ ]
+}
