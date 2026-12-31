@@ -1,0 +1,133 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "grilling",
+ "version": "0-558baad",
+ "in_one_line": "Your agent asks you about a plan in rounds of numbered questions, each with its own proposed answer, until nothing is left open.",
+ "made_by": "The project mattpocock/skills (S3, S4). The header of the skill names nobody (S1)",
+ "kept_by": "not known: neither the skill nor the README names who repairs it (S1, S4)",
+ "licence": {
+  "name": "MIT",
+  "of": "the repository",
+  "read_at_source": "LICENSE at the top of the repository is the MIT text, with a copyright line (S3). The folder of the skill has no licence, and its header names none (S1). MIT lets others copy, if the text goes with it"
+ },
+ "needs_skills": [],
+ "from": {
+  "address": "https://github.com/mattpocock/skills",
+  "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+  "path": "skills/productivity/grilling"
+ },
+ "changed_from_source": "LICENSE from the top of the repository is added to the folder, because MIT asks that its text goes with each copy. The files of the skill are as they were",
+ "get": {
+  "address": "not known: a draft has no address on our site",
+  "note": "Its home is the source, at the commit in from"
+ },
+ "works_with": "Any agent that can talk with a person. For its second half it needs one that can start helper agents (S1). A small file gives its name and one line to one kind of agent (S2). Not tried by us",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150",
+  "files": 3
+ },
+ "asks_for": {
+  "tools": [
+   "a way to start helper agents, to look up facts (S1)",
+   "not said: which tools the helpers use. It names only \"filesystem, tools, etc.\" (S1)"
+  ],
+  "connectors": [
+   "not said: its \"tools, etc.\" does not leave out a connector that the agent has (S1)"
+  ],
+  "hosts": [
+   "not said: a helper that looks up a fact may use the network, if the agent can (S1)"
+  ],
+  "sends": [
+   "not said: your plan and your answers stay in the session, and what a helper is given goes to that helper (S1)"
+  ],
+  "credentials": [],
+  "installs": [],
+  "runs": [
+   "not said: it has no program of its own, and does not say what a helper may run to find a fact (S1)"
+  ],
+  "files_outside": [
+   "reads what it needs to find a fact, on its own choice (S1). It names no folder and no limit"
+  ],
+  "changes": [],
+  "agents": [
+   "starts a helper agent with a new context, for a question that needs a fact (S1)"
+  ],
+  "costs": [
+   "not said: helper agents and long rounds use more of what the person pays for the agent"
+  ],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to answer each round, and to say at the end that you both mean the same. It says \"Do not act on it until the user confirms you have reached a shared understanding\" (S1)",
+  "to say what the agent may look at and what not, before it starts: the skill sends helpers to look without asking first (S1)",
+  "to read each question before saying yes: every question is worded so that yes takes the proposal of the agent (S1)"
+ ],
+ "limits": [
+  "It tells the agent: \"don't ask the user for anything you could look up yourself\" (S1). It is about facts and not about permission, but it does not say so: read in the code",
+  "A yes is the easy answer: \"Word each question so \\\"yes\\\" accepts your recommended answer\" (S1). A tired person can agree to a whole plan of the agent: read in the code",
+  "It can start by itself: its description names \"any 'grill' trigger phrases\" (S1): read in the code",
+  "The header names no version and no licence. The package of the whole repository says 1.3.2 (S5): read in the code",
+  "It names no end by time or by number of questions: it goes on until every branch is visited (S1): read in the code"
+ ],
+ "not_checked": [
+  "We did not load the skill, and held no session with it",
+  "Which agents read agents/openai.yaml, and what they do with it (S2)",
+  "The other skills of the repository that lean on this one",
+  "This is not a security reading"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/SKILL.md",
+   "read_at": "2026-12-31T08:10:53Z",
+   "sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb"
+  },
+  {
+   "id": "S2",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling/agents/openai.yaml",
+   "read_at": "2026-12-31T08:10:53Z",
+   "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+  },
+  {
+   "id": "S3",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/LICENSE",
+   "read_at": "2026-12-31T08:10:53Z",
+   "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+  },
+  {
+   "id": "S4",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/README.md",
+   "read_at": "2026-12-31T08:10:53Z",
+   "sha256": "de0a26b5b6420a38a0cd028f63bc3e0ab253d1178d299e9b0b1c74b3e23fa5a3"
+  },
+  {
+   "id": "S5",
+   "address": "https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/.claude-plugin/plugin.json",
+   "read_at": "2026-12-31T08:10:53Z",
+   "sha256": "5ac658336404c0b09a7c3f6d754a649fd7721cf1b5c604c36c6d62a96e8c81f7"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-31T08:10:53Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "fetched mattpocock/skills at the commit above with git, and read the files of the skill as text",
+   "result": "2 files in its folder. Nothing was loaded, run or followed"
+  },
+  {
+   "at": "2026-12-31T08:11Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "added LICENSE from the top of the repository to a copy of the folder, and calculated skill-hash/1 with skill_check.py (SHA-256 337d952f817d352273b9733e7bc4fc8f7608b936581132787e84f98b2fd277bd) and with the shell command of the form",
+   "result": "e7ba17f3a27367b3159a808e83ad1804a1c275b505e08548dab55def8d9d2150, both ways. Without LICENSE it is 20ddb4ae1628dc5280cde5f97ba6e3cd09a4218ba91e2854c12b2bf9d4f5c174"
+  },
+  {
+   "at": "2026-12-31T08:12Z",
+   "who": "cl-2.skills.conductor@dinis",
+   "did": "wrote this listing. No other listing of this skill was opened",
+   "result": "draft. Known before: the table in pictures.md of cl-1.skills.conductor, with the hash, the licence and the missing header lines"
+  }
+ ]
+}
