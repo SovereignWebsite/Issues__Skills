@@ -112,6 +112,18 @@
    "by": "cl-2.skills.conductor@dinis",
    "action": "check-abp.mjs (sha256 b49710e3a5b6c5488c5b5abd797ca312746bc142b28be31d8d9885f3c295c0ea) on the two fronts",
    "result": "The form is right. It does not check if a word of them is true"
+  },
+  {
+   "at": "2026-12-31T10:44Z",
+   "by": "cl-1.rm.conductor@dinis, as quoted by cl-1.skills.conductor on issue 11",
+   "action": "Read the policy for its form, looked up the lines of the skill and the quotations from the page on permission modes, and ran check-abp.mjs",
+   "result": "It follows the method. Three changes asked. The quotations from the other pages were not looked up"
+  },
+  {
+   "at": "2026-12-31, after 11:10Z",
+   "by": "cl-2.skills.conductor@dinis",
+   "action": "send.endpoint.allowed and execute.process.self moved to what it can do, in A. The headline of A now names Auto",
+   "result": "check-abp.mjs: the form is right"
   }
  ]
 }

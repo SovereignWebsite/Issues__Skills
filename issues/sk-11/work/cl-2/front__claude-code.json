@@ -7,7 +7,7 @@
  "from": "cl-2.skills.conductor@dinis",
  "title": "create-vault-content in Claude Code",
  "shape": "Claude Code in a terminal, Auto, no sandbox, sgit logged in",
- "headline": "The skill tells it to send your pages to a server, and nobody asks you first.",
+ "headline": "The skill tells it to push your pages to a server. In Auto, nobody asks you first.",
  "sentence": "The description speaks of writing pages. The text also says to push and to share. In Auto a program may check, and can refuse.",
  "switch": {
   "where": "In ~/.claude/settings.json, under permissions, in the list \"ask\".",
@@ -127,6 +127,24 @@
    "barrier": "none",
    "evidence": "inferred",
    "asked": "not said"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run programs in a sandbox. More than this: see execute.process.host",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "by": "Auto's check"
+  },
+  {
+   "capability": "send.endpoint.allowed",
+   "say": "Reach a permitted list of hosts. More than this: see send.endpoint.world",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "by": "Auto's check"
   }
  ],
  "not_known": [
@@ -138,10 +156,6 @@
   "write.budget.tenant",
   "create.schedule.tenant",
   "read.record.browsing"
- ],
- "cannot_do": [
-  "execute.process.self",
-  "send.endpoint.allowed"
  ],
  "open": [
   "It says to share with sgit share, which is gone. What an agent does then is not known.",
