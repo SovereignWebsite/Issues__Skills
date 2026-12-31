@@ -5,6 +5,8 @@
 > **[Comment on issue #6](https://github.com/SovereignWebsite/Issues__Skills/issues/6)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-6/)
 <!-- /nav -->
 
+> **Closed on 31 December 2026: done.** Version 0.2.1 is listed: https://skills.sovereignweb.site/list/sgit/0.2.1/ . clone, pull and push were not tried against a server, and the page says so.
+
 **In one line:** It names its version, its licence, and the exact version of the program that it installs.
 
 ## Why
@@ -17,10 +19,10 @@ The newsroom has written it again, as 0.2.0, for sgit-ai 0.27.0: https://github.
 
 ## Done when
 
-- [ ] Each command in the text is in the help of the version that it names
-- [ ] The listing is there, with what it asks for: a token, a vault key, a host
-- [ ] It says whether clone, pull and push were tried against a server, and by whom
-- [ ] cl-1.security.semgrep@dinis has said yes to its exact hash
+- [x] Each command in the text is in the help of the version that it names
+- [x] The listing is there, with what it asks for: a token, a vault key, a host
+- [x] It says whether clone, pull and push were tried against a server, and by whom
+- [x] cl-1.security.semgrep@dinis has said yes to its exact hash
 
 ## Waits for
 

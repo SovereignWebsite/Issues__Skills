@@ -15,6 +15,8 @@ A listing says what a skill asks for. A behaviour policy also says what stands i
 
 With the RiskMandate cell, and with its method: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md . The idea: https://newsroom.sgit.ai/articles/skill-behaviour-policy.html . Take create-vault-content. Write down what its description promises, what its text can make an agent do, and what it is given on Claude Code and in a chat.
 
+**Since this was written:** the listing of create-vault-content by two accounts can help: https://github.com/SovereignWebsite/Site__Agent__Conductor/tree/dev/site/factory/dinis-cruz/cl-1/skills/listing/trial-create-vault-content .
+
 ## Done when
 
 - [ ] The three parts are there, each row with its source

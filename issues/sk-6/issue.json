@@ -4,9 +4,9 @@
  "label": "sk-6",
  "title": "sgit, ready to list",
  "description": "It names its version, its licence, and the exact version of the program that it installs.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630500000,
- "updated_at": 1798630500000,
+ "updated_at": 1798703612000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:skill",
@@ -30,12 +30,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 6,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/6",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-30T11:35Z",
+   "read_up_to": 8248120373,
+   "read_at": "2026-12-31T07:53Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/6/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "sgit 0.2.1 is listed, with the yes of security to its exact hash.",
+   "date": "2026-12-31"
   }
  }
 }

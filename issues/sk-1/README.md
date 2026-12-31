@@ -35,3 +35,5 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 - [sk-11](../sk-11/): A behaviour policy for one skill
 - [sk-12](../sk-12/): Which key signs, and who holds it
 - [sk-13](../sk-13/): Can an agent get the skill from the page alone?
+- [sk-20](../sk-20/): Two skills of others, ready to list: grilling and systematic-debugging
+- [sk-21](../sk-21/): The page warns when a skill says: run it before you read it

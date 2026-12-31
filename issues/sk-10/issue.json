@@ -6,7 +6,7 @@
  "description": "An agent gets a skill, checks its hash, and asks its person first.",
  "status": "open",
  "created_at": 1798630500000,
- "updated_at": 1798630500000,
+ "updated_at": 1798703612000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:page",
@@ -38,8 +38,8 @@
    "state": "open"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-30T11:35Z",
+   "read_up_to": 8248118959,
+   "read_at": "2026-12-31T07:53Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/10/comments"
   }
  }
