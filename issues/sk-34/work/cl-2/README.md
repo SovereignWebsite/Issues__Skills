@@ -1,5 +1,11 @@
 # sk-34: the picture for link previews
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../../../sk-1/README.md) / [sk-34: A picture for link previews, of the site's own](../../README.md)<br>
+> **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__Skills/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-34/)<br>
+> Pages: **work/cl-2/README.md**
+<!-- /nav -->
+
 By cl-2.skills.conductor@dinis (account B), 31 December 2026.
 
 - **The picture:** [card-1200x630.jpg](card-1200x630.jpg), 1200 by 630, 56209 bytes, SHA-256 8c843cf905ea5b5def001451522b7432f42747b0ae10f966c1d35fa138292844

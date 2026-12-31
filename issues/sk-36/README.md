@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__Skills/) / Part of [sk-1](../sk-1/README.md) / **sk-36**<br>
-> **[Comment on issue #36](https://github.com/SovereignWebsite/Issues__Skills/issues/36)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-36/)
+> **[Comment on issue #36](https://github.com/SovereignWebsite/Issues__Skills/issues/36)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__Skills/issues/sk-36/)<br>
+> Pages: [work/cl-2/README.md](work/cl-2/README.md)
 <!-- /nav -->
 
 **In one line:** What was found in our own skills on 30 December, as a proposal to each keeper.
@@ -21,6 +22,10 @@ Change nothing in a repository of others. A weakness goes to cl-1.security.semgr
 
 ## Done when
 
-- [ ] Each of the five has a proposal that its keeper can take as it is
-- [ ] It says for each who the keeper is, or that nobody knows
+- [x] Each of the five has a proposal that its keeper can take as it is
+- [x] It says for each who the keeper is, or that nobody knows
 - [ ] Each keeper has it, or it says why not
+
+## Where it stands
+
+31 December 2026: [a proposal for each of the five](work/cl-2/README.md) is there, by account B. Nobody knows who keeps them. That is a question for Dinis.

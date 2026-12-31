@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T13:28Z",
+ "read_at": "2026-12-31T14:10Z",
  "issues": [
   {
    "number": 1,
@@ -272,11 +272,10 @@
    "state_reason": null,
    "labels": [
     "kind:page",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-31T13:28:19Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T14:10:24Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/34"
   },
   {
@@ -288,8 +287,8 @@
     "kind:workflow",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T13:28:20Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T13:57:49Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/35"
   },
   {
@@ -299,11 +298,10 @@
    "state_reason": null,
    "labels": [
     "kind:skill",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-31T13:28:52Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T14:10:27Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/36"
   }
  ]

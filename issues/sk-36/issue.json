@@ -6,7 +6,7 @@
  "description": "What was found in our own skills on 30 December, as a proposal to each keeper.",
  "status": "open",
  "created_at": 1798723732000,
- "updated_at": 1798723732000,
+ "updated_at": 1798726218000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:skill",
@@ -28,8 +28,8 @@
    "state": "open"
   },
   "github_comments": {
-   "read_up_to": 0,
-   "read_at": "2026-12-31T13:28Z",
+   "read_up_to": 8256220924,
+   "read_at": "2026-12-31T14:10Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/36/comments"
   }
  }
