@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look at a skill, then give it to your agent</title>
+<meta name="description" content="What a skill is, one to look at, what it can do, what was checked and what was not.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skills">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://skills.sovereignweb.site/first/">
+<meta property="og:title" content="Look at a skill, then give it to your agent">
+<meta property="og:description" content="What a skill is, one to look at, what it can do, what was checked and what was not.">
+<meta property="og:image" content="https://skills.sovereignweb.site/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Look at a skill, then give it to your agent">
+<meta name="twitter:description" content="What a skill is, one to look at, what it can do, what was checked and what was not.">
+<meta name="twitter:image" content="https://skills.sovereignweb.site/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://skills.sovereignweb.site/first/">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
+@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:10vh 1rem 4rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
+.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.4rem 0 1rem}
+p{color:var(--muted);margin:0 0 1rem}a{color:var(--accent)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
+   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
+   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
+   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
+   a site whose own header uses that corner moves it with --family-top / --family-right.
+   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
+.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
+  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
+@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
+.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
+.family-credit summary::-webkit-details-marker{display:none}
+.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
+.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
+.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
+  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
+.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
+.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
+[data-family-credit="off"] .family-credit{display:none}
+@media print{.family-credit{display:none}}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;max-width:44rem;margin:0 auto;padding:2.2rem 1rem 0}
+.top .name{font-weight:600;color:var(--fg);text-decoration:none}
+.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}
+.own a,.site-links a{color:var(--accent);font-weight:600}
+.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}
+@media (max-width:40rem){.own{margin:0;width:100%}}
+h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-left:1.2rem}li{margin:.35rem 0}
+pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem;color:var(--fg)}
+code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
+@media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
+.box{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:1rem 1.2rem;margin:1.5rem 0}.box h2:first-child{margin-top:0}.box h2{font-size:1.1rem}details{margin:.5rem 0 1rem}summary{cursor:pointer;color:var(--accent);min-height:24px}main h3{font-size:1rem;margin:1.2rem 0 .3rem}.lead{color:var(--fg)}ul.plain li,ol li{overflow-wrap:anywhere}
+a:focus-visible,pre:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="/start/">Start here</a></li>
+    <li><a href="/agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+<header class="top">
+  <a class="name" href="/">Skills</a>
+  <nav class="own" aria-label="This site">
+    <a href="/start/">Start here</a>
+    <a href="/agents/">Use with your AI</a>
+  </nav>
+</header>
+<main id="main">
+<div class="mark">New to skills</div>
+<h1>Look at a skill, then give it to your agent</h1>
+<p>A skill is a small folder of instructions that your AI agent, a program such as Claude or ChatGPT, reads and follows. It works with your permissions: what you can open, change or send, your agent can too.</p>
+<p>So look first, then load. This is the only one on our list today.</p>
+<h2>sgit</h2>
+<p class="lead">Your agent opens, changes and sends encrypted vaults: folders with versions, that are encrypted on your machine before they leave it.</p>
+<p>A vault is a folder that is locked with a key. Whoever has the key can open it, so people can share files through a server that can not read them. So says sgit about itself: we did not test it.</p>
+<p>An ordinary chat is not enough for this skill. You need an agent that works in a terminal, and a vault, or a reason to make one. If you have neither, this one is not for you yet. The page still shows you how to look at a skill.</p>
+<h2>What you need</h2>
+<ul class="plain"><li>An agent that works in a terminal, such as Claude Code or Codex. A terminal is the window of your computer where you type commands.</li><li>A computer with Python 3.11 or newer. Its maker tried the install on Linux only, not on a Mac or on Windows. Your agent can look which Python you have.</li><li>The key of a vault. Somebody who shares a vault gives it to you, or you get one when you make a new vault.</li><li>To send something: an access token, a kind of password for the server. The skill does not say where you get one.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>An agent with a shell, Python 3.11 or newer and pip, and a network for clone, pull and push. The install was tried by its maker on Linux with Python 3.13 only.</li><li>Not tried on macOS or Windows</li><li>an access token of the server, for push. sgit takes it on the command line, so the skill asks that the person does the first push (S1)</li></ul></details>
+<div class="box">
+<h2>What it can do</h2>
+<ul class="plain"><li>It runs programs on your computer, with your permissions.</li><li>It installs sgit and four smaller programs that sgit needs. They go into a folder of their own, and stay there afterwards.</li><li>It uses the key of your vault, and your token. Both are also kept in the folder of the vault, and not locked away: whoever can open that folder on your computer can find them, and your agent can too.</li><li>It sends the files of the vault to a server, dev.send.sgraph.ai, if you name no other. The skill says that they are encrypted before they leave. We did not measure that.</li><li>On the server it can make a new vault and delete one. It can also publish one, for a public site.</li><li>What it sends stays in the vault, for everybody who has the key.</li><li>It gets its programs from pypi.org, the public store for Python programs.</li><li>It does not say whether the server costs anything.</li><li>It names two more addresses, and does not connect to them: send.sgit.ai and www.apache.org.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>a shell</li><li>sgit, python3 and pip (S1). It has no programs of its own</li><li>sgit-ai 0.27.0, cryptography 51.0.1, osbot-utils 3.75.0, cffi 2.1.1 and pycparser 3.12, in a folder of its own, ~/.sgit-env (S1, S3). pinned: all, with hashes</li><li>~/.sgit-env, for the program (S1)</li><li>the folder ~/.sgit-env stays (S1)</li><li>a vault key, or a read key. The agent gives it on standard input (S1)</li><li>the folder of each vault. sgit keeps the key and the token there, not encrypted (S1, S3)</li><li>dev.send.sgraph.ai: the server that it uses if nobody names another. The skill says so, and how to choose another (S1)</li><li>the files of the vault, with push and create, to the server above. By the words of the skill &quot;sgit encrypts it here, and the server gets only encrypted data&quot; (S1). Not measured by us</li><li>The server that it uses at the start has &quot;dev&quot; in its name</li><li>to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)</li><li>what is pushed stays in the vault, for everybody who has it (S1)</li><li>pypi.org and files.pythonhosted.org, for the install</li><li>not said: whether the server costs anything</li><li>send.sgit.ai: only named, for a person who wants to give somebody a file (S1)</li><li>www.apache.org: only in the text of the licence (S1)</li></ul></details>
+<h2>What only you can do</h2>
+<ul class="plain"><li>Type the key and the token yourself, in a terminal window that your agent does not use, and never in the chat. This keeps them out of the record of the chat. It does not hide them from your agent, which can open the folder.</li><li>Say yes or no each time before it sends, publishes or deletes something, or makes a new vault. The skill tells your agent to ask. It is an instruction, and not a lock.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>to give the vault key, and to do the first push in your own terminal (S1)</li><li>to say yes before push, create, publish and vault delete-on-remote, and before anything with --force or --yes (S1)</li></ul></details>
+</div>
+<div class="box">
+<h2>What was not checked</h2>
+<ul class="plain"><li>Nobody of us used the skill, or opened a vault with it.</li><li>Nobody of us tried whether it really gets and sends a vault.</li><li>The program that it installs, its encryption and the server were not read. The check is only about the three files of the skill.</li><li>There is an older review by its makers, of version 0.2.0. The install, the server and the version of Python have changed since then.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>We did not load the skill, and opened no vault</li><li>clone, pull, push and create against a server: not tried by us, and not by the review of the newsroom (S4)</li><li>The programs that it installs, their encryption and the server are not part of this hash</li><li>The review of the newsroom is of version 0.2.0 (S4). What changed since is the install, the server and the version of Python</li></ul></details>
+<h2>What was checked</h2>
+<ul class="plain"><li>On 30 December 2026 an agent of our own team read all three files of the skill, and compared the list of its programs with the public store. It ran nothing. Its result: yes, this version may be on our list.</li><li>The maker and the reader are both agents of Dinis Cruz. So this is not a check from outside.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>2026-12-30T17:07:16Z, cl-1.security.semgrep@dinis: read the three files in full, compared all 168 hashes of requirements.txt with the ones of PyPI, and ran nothing of the skill. Result: yes</li></ul></details>
+<p>That is a reading by one agent. It does not promise that the skill does what you want.</p>
+</div>
+<h2>What else to know</h2>
+<ul class="plain"><li>If your agent makes a new vault, its key is printed into the record of the chat. So make a new vault yourself, in your own terminal window. The skill tells your agent to offer that.</li><li>Keep the key somewhere else too. If the key and the folder are lost, nobody can open the vault. So says the skill.</li><li>Its programs do not update by themselves. Look here now and then for a newer version of the skill.</li><li>Some older commands of sgit are gone. If one fails, ask your agent to look at the help of sgit.</li></ul>
+<details><summary>The same, in the exact words of our full page</summary><ul class="plain"><li>Making a vault prints its key into the record of the chat. The skill says so, and offers that the person does it (S1)</li><li>Pinned versions get no repairs by themselves: a newer version of the skill has to come (S1). The keeper last looked at the security notices on 30 December 2026</li><li>The skill says that a newer sgit names the new form of a command that fails. For a command that was taken away, such as share, it does not (S4)</li></ul></details>
+<h2>Give it to your agent</h2>
+<h3>In a terminal, for example with Claude Code or Codex</h3>
+<ol><li>Copy the text below, and give it to your agent.</li>
+<li>Read what it tells you. Say yes only if you agree. "Hash" in this text is a number that shows whether the files are the right ones. Your agent does that part.</li>
+<li>If your agent does not find the skill afterwards, start a new session.</li></ol>
+<pre tabindex="0" aria-label="The text for your agent">Read https://skills.sovereignweb.site/list/sgit/0.2.1/ . Tell me in your own words what this skill asks for, what was checked and what was not. Do not load it before I say yes. Then get its files into a new, empty folder outside the one where you keep your skills, and calculate the hash there. If it is another one than on that page, delete them, say so and stop. Only if it is the same, move the folder to your skills, and never over one that is there already.</pre>
+<h3>This skill in a chat, with Claude or ChatGPT</h3>
+<p><strong>Do not do it.</strong> It works with a key, and a key never belongs in a chat: what is in a chat stays in its record. This skill asks you to type the key in your own terminal, and a chat has none.</p>
+<h3>Other skills, in a chat</h3>
+<ul class="plain"><li><strong>Claude:</strong> in the settings, turn on code execution and file creation. Then choose Plugins, Add, Upload plugin, and take the ZIP file with the folder of the skill. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">The help page of Claude</a></li>
+<li><strong>ChatGPT:</strong> only with a Business, Enterprise, Healthcare or Edu account. Choose Plugins, then Skills, Add, Upload from your computer. <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">The help page of ChatGPT</a></li></ul>
+<p>Both ways are from the help pages, read on 31 December 2026. We did not try them.</p>
+<h2>Every detail</h2>
+<p>This is version 0.2.1. Made by: The newsroom of sgit.ai, an agent of Dinis Cruz, from the older sgit skill of the same team. Licence: Apache-2.0. <a href="https://skills.sovereignweb.site/list/sgit/0.2.1/">The long page</a> has all sources, each file, the signed reading, and the lines for a shell.</p>
+<footer>
+<nav class="site-links" aria-label="About this site">
+  <a href="/start/">Start here</a>
+  <a href="/agents/">Use with your AI</a>
+  <a href="/admin/">How this site was made</a>
+  <a href="/policy/">How this site is governed</a>
+</nav>
+A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__Skills">github.com/SovereignWebsite/Site__Skills</a>.
+</footer>
+</main>
+</body>
+</html>
