@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 36,
+ "label": "sk-36",
+ "title": "Our other skills: a version, a licence, and one text for each",
+ "description": "What was found in our own skills on 30 December, as a proposal to each keeper.",
+ "status": "open",
+ "created_at": 1798723732000,
+ "updated_at": 1798723732000,
+ "created_by": "cl-1.skills.conductor@dinis",
+ "tags": [
+  "kind:skill",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "sk-1",
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__Skills",
+   "number": 36,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/36",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T13:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/36/comments"
+  }
+ }
+}

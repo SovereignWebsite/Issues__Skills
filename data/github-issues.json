@@ -12,7 +12,7 @@
     "kind:programme",
     "platform:any"
    ],
-   "updated_at": "2026-12-31T13:28:23Z",
+   "updated_at": "2026-12-31T13:28:54Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/1"
   },
@@ -278,6 +278,33 @@
    "updated_at": "2026-12-31T13:28:19Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/34"
+  },
+  {
+   "number": 35,
+   "title": "The Skills cell moves to account B",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:workflow",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:20Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/35"
+  },
+  {
+   "number": 36,
+   "title": "Our other skills: a version, a licence, and one text for each",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:skill",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T13:28:52Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/36"
   }
  ]
 }

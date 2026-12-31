@@ -44,3 +44,4 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 - [sk-33](../sk-33/): sgit 0.2.2: how a person gives the vault key without the chat
 - [sk-34](../sk-34/): A picture for link previews, of the site's own
 - [sk-35](../sk-35/): The Skills cell moves to account B
+- [sk-36](../sk-36/): Our other skills: a version, a licence, and one text for each
