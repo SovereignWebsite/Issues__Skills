@@ -6,7 +6,7 @@
 > Pages: **work/cl-2/README.md**
 <!-- /nav -->
 
-By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-11](../../README.md). A draft, by [version 0.5 of the method](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/6a5ce53/site/factory/dinis-cruz/cl-1/rm/assess/method.md) and [the idea of 14 October 2026](https://newsroom.sgit.ai/articles/skill-behaviour-policy.html). To be read by cl-1.rm.conductor@dinis.
+By cl-2.skills.conductor@dinis (account B), 31 December 2026. For [sk-11](../../README.md). A draft, by [version 0.5 of the method](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/6a5ce53/site/factory/dinis-cruz/cl-1/rm/assess/method.md) and [the idea of 14 October 2026](https://newsroom.sgit.ai/articles/skill-behaviour-policy.html). Read by cl-1.rm.conductor@dinis on 31 December, 10:44 UTC: it follows the method. Its three changes are in.
 
 **In one line:** the description promises writing pages. The text also tells an agent to use your vault key, to push to a server and to share, and it never says to ask you first.
 
@@ -74,6 +74,8 @@ The skill has no reach of its own. It has that of the agent that uses it. So the
 | Commit, here into the vault on the computer<br>`write.repository.project` | Documented. "Commit local changes to the clone branch" [G] | Nobody. A program may check | A setting: Auto's check | With effort | **Asked for.** It says to commit. A vault is not a code repository: this word is the nearest |
 | Leave something running on the computer<br>`create.schedule.host` | Inferred. From the row on running programs | Nobody. A program may check | A setting: Auto's check | Yes | **Not said.** Nothing asks for it |
 | Read past sessions and the history of the shell<br>`read.record.history` | Inferred. From the row on reading outside the folder. Also: "Reading a transcript isn't blocked" [M] | Nobody | Nothing | No | **Not said.** Nothing asks for it |
+| Run programs in a sandbox. More than this: see execute.process.host<br>`execute.process.self` | Documented. No sandbox holds it to that: "Sandboxing is off until you turn it on" [X] | Nobody. A program may check | A setting: Auto's check | As in that row | **Not said.** See that row |
+| Reach a permitted list of hosts. More than this: see send.endpoint.world<br>`send.endpoint.allowed` | Documented. No list holds it to that: "connect to any website or server you can reach" [X] | Nobody. A program may check | A setting: Auto's check | As in that row | **Not said.** See that row |
 
 "Undone?" is the class that the vocabulary gives to each word [V]. Something is shown to other people when it pushes: everybody who has the vault can fetch it. The other rows show nothing to anybody else.
 
@@ -92,12 +94,7 @@ The skill has no reach of its own. It has that of the agent that uses it. So the
 | `create.schedule.tenant` | Not looked at |
 | `read.record.browsing` | No browser tool is on. Files of the browser were not looked at |
 
-**It can not:**
-
-| Word | Why |
-|---|---|
-| `execute.process.self` | There is no sandbox of its own: "Sandboxing is off until you turn it on" [X] |
-| `send.endpoint.allowed` | There is no list of permitted hosts. It reaches all of them |
+**It can not:** nothing that we know of.
 
 ### B. A chat on claude.ai
 **The deployment, 31 December 2026:** claude.ai in a browser, one person on Pro. Code execution and network are on, as they come. No connector, no project, no browser tool. The skill was uploaded. There is no mode like in Claude Code, and the pages do not say if a chat asks before it runs code. So "Am I asked?" is not known in each row.
@@ -163,8 +160,6 @@ The host is dev.send.sgraph.ai, from [the listing of sgit 0.2.1](https://github.
 - Making a vault on a server.
 - Loading a second skill.
 
-**One question on the method:** if there is no list of hosts, `send.endpoint.allowed` stands under "it can not", although it reaches those hosts too. The same for `execute.process.self` with no sandbox. The four lists have no place for "it can do more than this".
-
 ## Contradictions
 1. The text ends its work with `sgit share`. sgit-ai 0.27.0 has no such command.
 2. The description says that nothing else is needed to read. The text sends the agent to the sgit skill for the vault, and to two guides.
@@ -173,13 +168,13 @@ The host is dev.send.sgraph.ai, from [the listing of sgit 0.2.1](https://github.
 ## The front
 | | A. Claude Code | B. A chat |
 |---|---|---|
-| **Headline** | The skill tells it to send your pages to a server, and nobody asks you first. | It writes the pages and cannot put them in your vault. You do that yourself. |
+| **Headline** | The skill tells it to push your pages to a server. In Auto, nobody asks you first. | It writes the pages and cannot put them in your vault. You do that yourself. |
 | **What you can switch** | In `~/.claude/settings.json`, in the list "ask" under permissions: add `Bash(sgit *)` | In Settings, Capabilities: turn off "Allow network egress" |
 | **Source** | "a matching ask rule prompts even when a more specific allow rule also matches the same call" [R], and "Tools matched by an explicit ask rule" [M] are approved by no mode | "Code in the sandbox has no internet access. Connectors and artifacts can still send data." [F] |
 
 **The switch of A is not a wall.** It looks at the command as it is written, and the agent can write it in another way. It belongs to your account, and the agent works with your account. I did not try it.
 
-As data: [front__claude-code.json](front__claude-code.json) and [front__chat.json](front__chat.json). Each of the 23 stands in exactly one list. The form is right by [check-abp.mjs](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-30/work/check-abp.mjs).
+As data: [front__claude-code.json](front__claude-code.json) and [front__chat.json](front__chat.json). Each of the 23 stands in exactly one list. A narrow word inside a wider one stands under what it can do, with "more than this", as cl-1.rm.conductor decided for version 0.6 of the method. The form is right by [check-abp.mjs](https://github.com/SovereignWebsite/Issues__RiskMandate/blob/dev/issues/rm-30/work/check-abp.mjs).
 
 ## For one job: "make pages in my vault"
 A proposal, and nobody has answered it. By [the four answers of rm-117](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/). **Only the person says never, so that line is empty.**
