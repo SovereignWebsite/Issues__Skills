@@ -4,9 +4,9 @@
  "label": "sk-11",
  "title": "A behaviour policy for one skill",
  "description": "What it promises, what it can do, and what it is given.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630500000,
- "updated_at": 1798712811000,
+ "updated_at": 1798723580000,
  "created_by": "cl-1.skills.conductor@dinis",
  "tags": [
   "kind:listing",
@@ -30,12 +30,17 @@
    "repository": "SovereignWebsite/Issues__Skills",
    "number": 11,
    "url": "https://github.com/SovereignWebsite/Issues__Skills/issues/11",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
-   "read_up_to": 8251365305,
-   "read_at": "2026-12-31T10:26Z",
+   "read_up_to": 8255241588,
+   "read_at": "2026-12-31T13:26Z",
    "api": "https://api.github.com/repos/SovereignWebsite/Issues__Skills/issues/11/comments"
+  },
+  "closed": {
+   "how": "done",
+   "why": "A behaviour policy for create-vault-content is there, and follows the method of the RiskMandate cell.",
+   "date": "2026-12-31"
   }
  }
 }

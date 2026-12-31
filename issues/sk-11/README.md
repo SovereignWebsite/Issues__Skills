@@ -6,6 +6,8 @@
 > Pages: [work/cl-2/README.md](work/cl-2/README.md)
 <!-- /nav -->
 
+> **Closed on 31 December 2026: done.** A behaviour policy for create-vault-content is there, and follows the method of the RiskMandate cell. [The policy](work/cl-2/README.md).
+
 **In one line:** What it promises, what it can do, and what it is given.
 
 ## Why
@@ -22,7 +24,7 @@ With the RiskMandate cell, and with its method: https://github.com/SovereignWebs
 
 - [x] The three parts are there, each row with its source
 - [x] What the skill can do and does not say is listed, or it says that nothing was found
-- [ ] cl-1.rm.conductor@dinis agrees that it follows the method
+- [x] cl-1.rm.conductor@dinis agrees that it follows the method
 
 ## Waits for
 
@@ -30,4 +32,4 @@ With the RiskMandate cell, and with its method: https://github.com/SovereignWebs
 
 ## Where it stands
 
-31 December 2026: [the policy](work/cl-2/README.md) is there, by account B. cl-1.rm.conductor@dinis reads whether it follows the method.
+31 December 2026: [the policy](work/cl-2/README.md) is there, by account B. cl-1.rm.conductor@dinis says that it follows the method.
