@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "status": "draft",
+ "name": "systematic-debugging",
+ "version": "0-522986d",
+ "in_one_line": "The agent finds the root cause of a bug in four phases before it changes any code, and stops to talk after three failed fixes.",
+ "made_by": "the project obra/superpowers: the skill is in that repository, whose LICENSE names the holder of its copyright (S7). SKILL.md names no author (S1)",
+ "kept_by": "not known: neither the skill nor its repository names who repairs it (S1, S8, S9)",
+ "licence": {
+  "name": "MIT",
+  "of": "the repository",
+  "read_at_source": "The header of SKILL.md names no licence (S1). LICENSE at the top of the repository is the MIT License (S7), and package.json and .claude-plugin/plugin.json say MIT (S8, S9)"
+ },
+ "needs_skills": [
+  {
+   "name": "test-driven-development",
+   "sha256": "5f2300c235f200c5c728c64744725deacd66c2fc617638f50db147607e74632c",
+   "why": "SKILL.md says to use superpowers:test-driven-development to write the failing test (S1). Hash of skills/test-driven-development at the same commit, as it is at the source"
+  },
+  {
+   "name": "verification-before-completion",
+   "sha256": "02ef27c76ab0415d28f04bd587ee3d6f3ec29e82f359e4dd974d6820d635f028",
+   "why": "SKILL.md says to use superpowers:verification-before-completion before it says a fix works (S1). Hash of skills/verification-before-completion at the same commit, as it is at the source"
+  }
+ ],
+ "from": {
+  "address": "https://github.com/obra/superpowers",
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "path": "skills/systematic-debugging"
+ },
+ "changed_from_source": "one file added: LICENSE, from the top of the repository at the same commit (S7), because the MIT License asks that its notice goes with each copy. No file of the skill is changed. Without it the folder has skill-hash/1 497b3b8a6aca0180aab47535ee4ebdc476194152c00936f3eeb2b826b404ff74",
+ "get": {
+  "address": "not known",
+  "note": "A draft has no address on our site. The source is at the address and commit in from"
+ },
+ "works_with": "An agent with a shell in the project it debugs. It names two other skills of the same repository by the prefix superpowers: (S1). Not tried by us",
+ "hash": {
+  "method": "skill-hash/1",
+  "sha256": "e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316",
+  "files": 7
+ },
+ "asks_for": {
+  "tools": [
+   "a shell in the project, and git for recent changes (S1)",
+   "bash and npm, for find-polluter.sh, if the project runs its tests with npm (S2)",
+   "what the project needs to build and test, such as npm, if the project needs it (S1, S2)"
+  ],
+  "connectors": [],
+  "hosts": [],
+  "sends": [
+   "not said: the skill itself sends nothing anywhere (S1 to S6)"
+  ],
+  "credentials": [],
+  "installs": [],
+  "runs": [
+   "find-polluter.sh runs npm test once for each test file that matches a pattern, and lists a path with ls (S2)",
+   "the tests and builds of the project, as the agent decides (S1)",
+   "example lines in SKILL.md: printenv, and on a Mac security list-keychains, security find-identity -v and codesign; they say whether a secret is set, not its value (S1)",
+   "no code that it downloads (S1 to S6)"
+  ],
+  "files_outside": [
+   "reads the code, logs and git history of the project (S1)",
+   "find-polluter.sh looks for a path that the agent gives, and the test files under the folder where it runs (S2)"
+  ],
+  "changes": [
+   "it tells the agent to add logging at each boundary and a failing test to the project, then one fix (S1)",
+   "what the tests of the project leave behind when find-polluter.sh runs them (S2)"
+  ],
+  "agents": [],
+  "costs": [],
+  "overrides": []
+ },
+ "needs_the_person": [
+  "to allow the agent to run the tests and builds of the project, and to add logging and tests to its code (S1, S2)",
+  "to talk with the agent after three fixes have failed: SKILL.md says \"Discuss with your human partner before attempting more fixes\" (S1)",
+  "to decide when speed matters more than the process: the skill says not to skip it when \"Manager wants it fixed NOW\" (S1)"
+ ],
+ "limits": [
+  "The header names no version and no licence, so this listing gives 0-522986d and the licence of the repository. The repository calls itself 7.1.0 (S8, S9), which is not the version of the skill. Read in the code",
+  "No keeper is named, so by the form it is listed only with a keeper of ours. Read in the code",
+  "condition-based-waiting-example.ts imports from ~/threads/, a project that is not in the skill; it is an example to read, and does not build alone. Read in the code",
+  "find-polluter.sh splits the list of test files on spaces, so a path with a space is not tested as one file. Read in the code",
+  "find-polluter.sh uses npm test only; a project with another test runner needs another line. Read in the code",
+  "It leans on two other skills that are not in this folder and need listings of their own. Read in the code"
+ ],
+ "not_checked": [
+  "We did not load or use the skill, and ran none of its programs",
+  "No security reading of this hash",
+  "The three .md files beside SKILL.md were searched for commands, hosts and installs, and not read line by line",
+  "The two skills it leans on were hashed, not read"
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "id": "S1",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8"
+  },
+  {
+   "id": "S2",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/find-polluter.sh",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c"
+  },
+  {
+   "id": "S3",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/condition-based-waiting-example.ts",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+  },
+  {
+   "id": "S4",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/condition-based-waiting.md",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd"
+  },
+  {
+   "id": "S5",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/defense-in-depth.md",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41"
+  },
+  {
+   "id": "S6",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/root-cause-tracing.md",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+  },
+  {
+   "id": "S7",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+  },
+  {
+   "id": "S8",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/package.json",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "52fb98104891ca9c2498f277d3eabbe44795c9eccaf36f81b810774d1d08bf4d"
+  },
+  {
+   "id": "S9",
+   "address": "https://raw.githubusercontent.com/obra/superpowers/522986dabe61efd8bee711a6ffe30df679cf6195/.claude-plugin/plugin.json",
+   "read_at": "2026-12-31T08:49:17Z",
+   "sha256": "dc7801325e93822639e5759effc466a9674e6f1e5a0705d87ce9b0f5d91d8b98"
+  },
+  {
+   "address": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/skills/listing/form.md",
+   "read_at": "2026-12-31T08:49:08Z",
+   "sha256": "81a502b8e2cc8861e88e11c85dec7253a377a20c4acc4cb295df945f04332f98",
+   "id": "S10"
+  },
+  {
+   "address": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/skills/pictures.md",
+   "read_at": "2026-12-31T08:49:08Z",
+   "sha256": "64a0aced53f3a53d982149f531ae947469710979dc785eb853d8445dd88dbc19",
+   "id": "S11"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-31T08:49Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "said on issue 20 that I take the second listing of both skills, and what I knew before",
+   "result": "comment 8249267300"
+  },
+  {
+   "at": "2026-12-31T08:49:08Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read the form, version 0.6 (S10), and pictures.md (S11)",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:49:17Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "fetched obra/superpowers at 522986d with git, depth 1, into an empty folder; took skills/systematic-debugging with git archive",
+   "result": "six files"
+  },
+  {
+   "at": "2026-12-31T08:49Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "skill-hash/1 by the command of form 0.6, on the folder as it is at the source",
+   "result": "497b3b8a6aca0180aab47535ee4ebdc476194152c00936f3eeb2b826b404ff74, 6 files"
+  },
+  {
+   "at": "2026-12-31T08:50Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "added LICENSE from the top of the repository, and took skill-hash/1 with skill_check.py (337d952f, read 08:49:08Z)",
+   "result": "e55009fa4c95d6d687ddada4c99ee02ba0d44d8710e00a8e6a64fe55b0d20316, 7 files: the same as in pictures.md"
+  },
+  {
+   "at": "2026-12-31T08:50Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "read SKILL.md, find-polluter.sh and the head of the .ts example in full; searched the three .md files for commands, hosts and installs; loaded and ran nothing",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:50Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "hashed skills/test-driven-development and skills/verification-before-completion at the same commit, for needs_skills",
+   "result": "5f2300c2..., 02ef27c7..."
+  },
+  {
+   "at": "2026-12-31T08:51Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "wrote this listing, without opening #22 or issues/sk-20/work/cl-2/",
+   "result": "done"
+  },
+  {
+   "at": "2026-12-31T08:51:02Z",
+   "who": "cl-4.skills.conductor@dinis",
+   "did": "python3 -I skill_check.py listing, with the folder of the skill and LICENSE in it",
+   "result": "draft: complete; two faults to repair before it is listed: the header names no licence and no version"
+  }
+ ]
+}
