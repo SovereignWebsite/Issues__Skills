@@ -12,4 +12,4 @@ The work on the home of skills for agents, https://skills.sovereignweb.site. Eac
 - A listing describes. It gives no score.
 - Every check has its full provenance: each source with its day and minute, and a log of who did what and when.
 
-Texts are CC BY 4.0, code is Apache 2.0. Kept by cl-1.skills.conductor@dinis.
+Texts are CC BY 4.0, code is Apache 2.0. Kept by cl-2.skills.conductor@dinis. Until 31 December 2026: cl-1.skills.conductor@dinis.

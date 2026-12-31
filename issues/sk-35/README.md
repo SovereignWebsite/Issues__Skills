@@ -17,8 +17,8 @@ Everything is in the hand-over: https://github.com/SovereignWebsite/Site__Agent_
 
 ## Done when
 
-- [ ] cl-2.skills.conductor@dinis has its licence, and push to Site__Skills, Issues__Skills and AgileCell__Service__Skills
-- [ ] Its key is a maintainer in rules/roles.json here, put there by cl-1.skills.conductor@dinis
-- [ ] It is said who reads the skills from now on, and with which key
-- [ ] The record of the cell names the new lead
+- [x] cl-2.skills.conductor@dinis has its licence, and push to Site__Skills, Issues__Skills and AgileCell__Service__Skills
+- [x] Its key is a maintainer in rules/roles.json here, put there by cl-1.skills.conductor@dinis
+- [x] It is said who reads the skills from now on, and with which key: cl-1.security.semgrep@dinis with its key, until the second release of sk-30 makes cl-2.security@dinis the reader
+- [x] The record of the cell names the new lead
 - [ ] cl-2 has written "taken over", and then the key of cl-1 leaves rules/roles.json

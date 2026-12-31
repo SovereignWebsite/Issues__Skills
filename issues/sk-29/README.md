@@ -13,7 +13,7 @@ Two test runs of account B (sk-13) and one of llms.txt (sk-10) showed what was n
 
 ## What
 
-The exact files, their hashes and where they are: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/handover.md . The question that Dinis has: "May the new sgit page and the instructions for agents go online?" Until cl-2.skills.conductor@dinis has written "taken over", cl-1.skills.conductor@dinis pushes it on his yes. After that, cl-2 does.
+The exact files, their hashes and where they are: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/skills/handover.md . The question that Dinis has: "May the new sgit page and the instructions for agents go online?" cl-2.skills.conductor@dinis asks him in its own session, and pushes it on his yes. cl-1.skills.conductor@dinis publishes nothing on the site any more (31 December 2026, 13:57 UTC, on issue 35).
 
 ## Done when
 
